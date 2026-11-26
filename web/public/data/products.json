@@ -3,7 +3,7 @@
     {
       "id": "camiseta-rugby-oldies",
       "slug": "camiseta-rugby-oldies",
-      "name": "Camiseta Rugby Oldies",
+      "name": "CAMISETA RUGBY OLDIES",
       "categoryIds": [
         "rugby"
       ],
@@ -89,7 +89,7 @@
     {
       "id": "camiseta-rugby-body",
       "slug": "camiseta-rugby-body",
-      "name": "Camiseta Rugby Body",
+      "name": "CAMISETA RUGBY BODY",
       "categoryIds": [
         "rugby"
       ],
@@ -114,7 +114,7 @@
     {
       "id": "camiseta-rugby-ultrabooks",
       "slug": "camiseta-rugby-ultrabooks",
-      "name": "Camiseta Rugby Ultrabooks",
+      "name": "CAMISETA RUGBY ULTRABOOKS",
       "categoryIds": [
         "rugby"
       ],
@@ -188,7 +188,7 @@
     {
       "id": "camiseta-rugby-london",
       "slug": "camiseta-rugby-london",
-      "name": "Camiseta Rugby London",
+      "name": "CAMISETA RUGBY LONDON",
       "categoryIds": [
         "rugby"
       ],
@@ -278,7 +278,7 @@
     {
       "id": "short-rugby-shane",
       "slug": "short-rugby-shane",
-      "name": "Short Rugby Shane",
+      "name": "SHORT RUGBY SHANE",
       "categoryIds": [
         "rugby"
       ],
@@ -303,7 +303,7 @@
     {
       "id": "short-rugby-durban",
       "slug": "short-rugby-durban",
-      "name": "Short Rugby Durban",
+      "name": "SHORT RUGBY DURBAN",
       "categoryIds": [
         "rugby"
       ],
@@ -377,7 +377,7 @@
     {
       "id": "short-rugby-wave",
       "slug": "short-rugby-wave",
-      "name": "Short Rugby Wave",
+      "name": "SHORT RUGBY WAVE",
       "categoryIds": [
         "rugby"
       ],
@@ -451,7 +451,7 @@
     {
       "id": "medias-largas",
       "slug": "medias-largas",
-      "name": "Medias Largas",
+      "name": "MEDIAS LARGAS",
       "categoryIds": [
         "rugby"
       ],
@@ -525,7 +525,7 @@
     {
       "id": "camiseta-futbol-air-fit",
       "slug": "camiseta-futbol-air-fit",
-      "name": "Camiseta Fútbol Air Fit",
+      "name": "CAMISETA FÚTBOL AIR FIT",
       "categoryIds": [
         "futbol"
       ],
@@ -599,7 +599,7 @@
     {
       "id": "camiseta-hockey-force",
       "slug": "camiseta-hockey-force",
-      "name": "Camiseta Hockey Force",
+      "name": "CAMISETA HOCKEY FORCE",
       "categoryIds": [
         "hockey-femenino"
       ],
@@ -705,7 +705,7 @@
     {
       "id": "pollera-hockey-con-calza",
       "slug": "pollera-hockey-con-calza",
-      "name": "Pollera Hockey con Calza",
+      "name": "POLLERA HOCKEY CON CALZA",
       "categoryIds": [
         "hockey-femenino"
       ],
@@ -813,8 +813,14 @@
               "width": 504,
               "height": 1017,
               "variants": [
-                { "src": "images/productos/pollera-hockey-calza-blanca-frente-480.webp", "width": 480 },
-                { "src": "images/productos/pollera-hockey-calza-blanca-frente-504.webp", "width": 504 }
+                {
+                  "src": "images/productos/pollera-hockey-calza-blanca-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/pollera-hockey-calza-blanca-frente-504.webp",
+                  "width": 504
+                }
               ]
             }
           ]
@@ -824,7 +830,7 @@
     {
       "id": "bermuda-c-corte-urban",
       "slug": "bermuda-c-corte-urban",
-      "name": "Bermuda c/corte Urban",
+      "name": "BERMUDA C/CORTE URBAN",
       "categoryIds": [
         "urban"
       ],
@@ -863,7 +869,7 @@
         },
         {
           "src": "images/productos/catalogo-f2b171a7b9647b66b7669dea-896.webp",
-          "alt": "Bermuda c/corte Urban, fotografía 2",
+          "alt": "Bermuda C/corte Urban, fotografía 2",
           "width": 896,
           "height": 1200,
           "variants": [
@@ -879,7 +885,7 @@
         },
         {
           "src": "images/productos/catalogo-4bfe8f337aa00bf36a52fefd-960.webp",
-          "alt": "Bermuda c/corte Urban, fotografía 3",
+          "alt": "Bermuda C/corte Urban, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1168,13 +1174,13 @@
     {
       "id": "camiseta-hockey-dama-c-mangas-valen",
       "slug": "camiseta-hockey-dama-c-mangas-valen",
-      "name": "CAMISETA HOCKEY DAMA C_MANGAS VALEN",
+      "name": "CAMISETA HOCKEY DAMA C/MANGAS VALEN",
       "categoryIds": [
         "hockey-femenino"
       ],
       "image": {
         "src": "images/productos/catalogo-11a76a964ab5c3cef1a7793b-960.webp",
-        "alt": "CAMISETA HOCKEY DAMA C_MANGAS VALEN, fotografía 1",
+        "alt": "CAMISETA HOCKEY DAMA C/MANGAS VALEN, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -1191,7 +1197,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-11a76a964ab5c3cef1a7793b-960.webp",
-          "alt": "CAMISETA HOCKEY DAMA C_MANGAS VALEN, fotografía 1",
+          "alt": "CAMISETA HOCKEY DAMA C/MANGAS VALEN, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1207,7 +1213,7 @@
         },
         {
           "src": "images/productos/catalogo-8543d4ec05590847c3c7f254-896.webp",
-          "alt": "CAMISETA HOCKEY DAMA C_MANGAS VALEN, fotografía 2",
+          "alt": "CAMISETA HOCKEY DAMA C/MANGAS VALEN, fotografía 2",
           "width": 896,
           "height": 1200,
           "variants": [
@@ -1223,7 +1229,7 @@
         },
         {
           "src": "images/productos/catalogo-692c0c6f0f11daa97ba8f821-960.webp",
-          "alt": "CAMISETA HOCKEY DAMA C_MANGAS VALEN, fotografía 3",
+          "alt": "CAMISETA HOCKEY DAMA C/MANGAS VALEN, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1239,7 +1245,7 @@
         },
         {
           "src": "images/productos/catalogo-e1e7568cb2b3dd926acf5cf0-960.webp",
-          "alt": "CAMISETA HOCKEY DAMA C_MANGAS VALEN, fotografía 4",
+          "alt": "CAMISETA HOCKEY DAMA C/MANGAS VALEN, fotografía 4",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1258,13 +1264,13 @@
     {
       "id": "camiseta-hockey-dama-c-mangas-wind",
       "slug": "camiseta-hockey-dama-c-mangas-wind",
-      "name": "CAMISETA HOCKEY DAMA C_MANGAS WIND",
+      "name": "CAMISETA HOCKEY DAMA C/MANGAS WIND",
       "categoryIds": [
         "hockey-femenino"
       ],
       "image": {
         "src": "images/productos/catalogo-66b06029f14f1812a8d2d92e-960.webp",
-        "alt": "CAMISETA HOCKEY DAMA C_MANGAS WIND, fotografía 1",
+        "alt": "CAMISETA HOCKEY DAMA C/MANGAS WIND, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -1281,7 +1287,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-66b06029f14f1812a8d2d92e-960.webp",
-          "alt": "CAMISETA HOCKEY DAMA C_MANGAS WIND, fotografía 1",
+          "alt": "CAMISETA HOCKEY DAMA C/MANGAS WIND, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1297,7 +1303,7 @@
         },
         {
           "src": "images/productos/catalogo-a57729d785a3cdf1263b9a30-960.webp",
-          "alt": "CAMISETA HOCKEY DAMA C_MANGAS WIND, fotografía 2",
+          "alt": "CAMISETA HOCKEY DAMA C/MANGAS WIND, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1850,13 +1856,13 @@
     {
       "id": "bermuda-c-corte-new-line",
       "slug": "bermuda-c-corte-new-line",
-      "name": "BERMUDA C_CORTE NEW LINE",
+      "name": "BERMUDA C/CORTE NEW LINE",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-1cce1dc1f6986020e2f2beec-960.webp",
-        "alt": "BERMUDA C_CORTE NEW LINE, fotografía 1",
+        "alt": "BERMUDA C/CORTE NEW LINE, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -1873,7 +1879,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-1cce1dc1f6986020e2f2beec-960.webp",
-          "alt": "BERMUDA C_CORTE NEW LINE, fotografía 1",
+          "alt": "BERMUDA C/CORTE NEW LINE, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1889,7 +1895,7 @@
         },
         {
           "src": "images/productos/catalogo-6acd9f7d426e8466b6210eb6-960.webp",
-          "alt": "BERMUDA C_CORTE NEW LINE, fotografía 2",
+          "alt": "BERMUDA C/CORTE NEW LINE, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1905,7 +1911,7 @@
         },
         {
           "src": "images/productos/catalogo-f0db8f559973da1ad3fab3f0-960.webp",
-          "alt": "BERMUDA C_CORTE NEW LINE, fotografía 3",
+          "alt": "BERMUDA C/CORTE NEW LINE, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1922,48 +1928,32 @@
       ]
     },
     {
-      "id": "bermunda-heat-rustica",
-      "slug": "bermunda-heat-rustica",
-      "name": "BERMUNDA HEAT RUSTICA",
+      "id": "bermuda-heat-rustica",
+      "slug": "bermuda-heat-rustica",
+      "name": "BERMUDA HEAT RUSTICA",
       "categoryIds": [
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-960.webp",
-        "alt": "BERMUNDA HEAT RUSTICA, fotografía 1",
+        "src": "images/productos/catalogo-f33bb3d3d4d713e76a196111-960.webp",
+        "alt": "BERMUDA HEAT RUSTICA, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-480.webp",
+            "src": "images/productos/catalogo-f33bb3d3d4d713e76a196111-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-960.webp",
+            "src": "images/productos/catalogo-f33bb3d3d4d713e76a196111-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-960.webp",
-          "alt": "BERMUNDA HEAT RUSTICA, fotografía 1",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
           "src": "images/productos/catalogo-f33bb3d3d4d713e76a196111-960.webp",
-          "alt": "BERMUNDA HEAT RUSTICA, fotografía 2",
+          "alt": "BERMUDA HEAT RUSTICA, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1978,8 +1968,24 @@
           ]
         },
         {
+          "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-960.webp",
+          "alt": "BERMUDA HEAT RUSTICA, vista trasera",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/catalogo-ca0b59d39942aa53f49bbd44-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
           "src": "images/productos/catalogo-8db01fde686293be53a7f072-960.webp",
-          "alt": "BERMUNDA HEAT RUSTICA, fotografía 3",
+          "alt": "BERMUDA HEAT RUSTICA, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -1995,7 +2001,7 @@
         },
         {
           "src": "images/productos/catalogo-36a627749d90cb35bd8e22f8-960.webp",
-          "alt": "BERMUNDA HEAT RUSTICA, fotografía 4",
+          "alt": "BERMUDA HEAT RUSTICA, fotografía 4",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2086,15 +2092,15 @@
       ]
     },
     {
-      "id": "buzo-canguro-reglan-air",
-      "slug": "buzo-canguro-reglan-air",
-      "name": "BUZO CANGURO REGLAN AIR",
+      "id": "buzo-canguro-RANGLAN-air",
+      "slug": "buzo-canguro-RANGLAN-air",
+      "name": "BUZO CANGURO RANGLAN AIR",
       "categoryIds": [
         "urban"
       ],
       "image": {
         "src": "images/productos/catalogo-fd886e063689bb5bb452ee75-960.webp",
-        "alt": "BUZO CANGURO REGLAN AIR, fotografía 1",
+        "alt": "BUZO CANGURO RANGLAN AIR, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -2111,7 +2117,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-fd886e063689bb5bb452ee75-960.webp",
-          "alt": "BUZO CANGURO REGLAN AIR, fotografía 1",
+          "alt": "BUZO CANGURO RANGLAN AIR, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2127,7 +2133,7 @@
         },
         {
           "src": "images/productos/catalogo-4bc9791bdd7d3dd967d9b7eb-960.webp",
-          "alt": "BUZO CANGURO REGLAN AIR, fotografía 2",
+          "alt": "BUZO CANGURO RANGLAN AIR, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2143,7 +2149,7 @@
         },
         {
           "src": "images/productos/catalogo-1a7f812a8c19c298c327de58-960.webp",
-          "alt": "BUZO CANGURO REGLAN AIR, fotografía 3",
+          "alt": "BUZO CANGURO RANGLAN AIR, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2160,15 +2166,15 @@
       ]
     },
     {
-      "id": "buzo-manga-ralgan-essential",
-      "slug": "buzo-manga-ralgan-essential",
-      "name": "BUZO MANGA RALGAN ESSENTIAL",
+      "id": "buzo-manga-RANGLAN-essential",
+      "slug": "buzo-manga-RANGLAN-essential",
+      "name": "BUZO MANGA RANGLAN ESSENTIAL",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-281d0d5a96f72e348efc78dd-960.webp",
-        "alt": "BUZO MANGA RALGAN ESSENTIAL, fotografía 1",
+        "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -2185,7 +2191,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-281d0d5a96f72e348efc78dd-960.webp",
-          "alt": "BUZO MANGA RALGAN ESSENTIAL, fotografía 1",
+          "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2201,7 +2207,7 @@
         },
         {
           "src": "images/productos/catalogo-3c75fdddb0c8feaadb9f5384-960.webp",
-          "alt": "BUZO MANGA RALGAN ESSENTIAL, fotografía 2",
+          "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2217,7 +2223,7 @@
         },
         {
           "src": "images/productos/catalogo-2292c21fe588863ed35e1dfa-960.webp",
-          "alt": "BUZO MANGA RALGAN ESSENTIAL, fotografía 3",
+          "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2233,7 +2239,7 @@
         },
         {
           "src": "images/productos/catalogo-f0c89c53215a0484b3face31-960.webp",
-          "alt": "BUZO MANGA RALGAN ESSENTIAL, fotografía 4",
+          "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 4",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2400,13 +2406,13 @@
     {
       "id": "campera-c-capucha-softshell-hombre",
       "slug": "campera-c-capucha-softshell-hombre",
-      "name": "CAMPERA C_CAPUCHA SOFTSHELL HOMBRE",
+      "name": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE",
       "categoryIds": [
         "urban"
       ],
       "image": {
         "src": "images/productos/catalogo-a75f73d1cd1d44b4448ac71e-960.webp",
-        "alt": "CAMPERA C_CAPUCHA SOFTSHELL HOMBRE, fotografía 1",
+        "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -2423,7 +2429,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-a75f73d1cd1d44b4448ac71e-960.webp",
-          "alt": "CAMPERA C_CAPUCHA SOFTSHELL HOMBRE, fotografía 1",
+          "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2439,7 +2445,7 @@
         },
         {
           "src": "images/productos/catalogo-bac53536a681dcc379c3f83a-960.webp",
-          "alt": "CAMPERA C_CAPUCHA SOFTSHELL HOMBRE, fotografía 2",
+          "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2455,7 +2461,7 @@
         },
         {
           "src": "images/productos/catalogo-13536fc6c5d2f6ee053a65fd-960.webp",
-          "alt": "CAMPERA C_CAPUCHA SOFTSHELL HOMBRE, fotografía 3",
+          "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2472,15 +2478,15 @@
       ]
     },
     {
-      "id": "campera-sofshell",
-      "slug": "campera-sofshell",
-      "name": "CAMPERA SOFSHELL",
+      "id": "campera-SOFTSHELL",
+      "slug": "campera-SOFTSHELL",
+      "name": "CAMPERA SOFTSHELL",
       "categoryIds": [
         "urban"
       ],
       "image": {
         "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
-        "alt": "CAMPERA SOFSHELL, fotografía 1",
+        "alt": "CAMPERA SOFTSHELL, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -2497,7 +2503,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
-          "alt": "CAMPERA SOFSHELL, fotografía 1",
+          "alt": "CAMPERA SOFTSHELL, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2513,7 +2519,7 @@
         },
         {
           "src": "images/productos/catalogo-1c0d0b2cb35d3a7e10ad5213-960.webp",
-          "alt": "CAMPERA SOFSHELL, fotografía 2",
+          "alt": "CAMPERA SOFTSHELL, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2529,7 +2535,7 @@
         },
         {
           "src": "images/productos/catalogo-c283a5ea18af2878f5ef59d4-960.webp",
-          "alt": "CAMPERA SOFSHELL, fotografía 3",
+          "alt": "CAMPERA SOFTSHELL, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2545,7 +2551,7 @@
         },
         {
           "src": "images/productos/catalogo-bce593162019b54656e72c38-960.webp",
-          "alt": "CAMPERA SOFSHELL, fotografía 4",
+          "alt": "CAMPERA SOFTSHELL, fotografía 4",
           "width": 960,
           "height": 960,
           "variants": [
@@ -2561,7 +2567,7 @@
         },
         {
           "src": "images/productos/catalogo-c3da124f9f23ff3819c322b5-960.webp",
-          "alt": "CAMPERA SOFSHELL, fotografía 5",
+          "alt": "CAMPERA SOFTSHELL, fotografía 5",
           "width": 960,
           "height": 960,
           "variants": [
@@ -3024,13 +3030,13 @@
     {
       "id": "musculosa-sublimada-hombre",
       "slug": "musculosa-sublimada-hombre",
-      "name": "MUSCULOSA SUBLIMADA HOMBRE",
+      "name": "MUSCULOSA DRY FIT HOMBRE",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-1212b0be16a80bbae0d2792a-960.webp",
-        "alt": "MUSCULOSA SUBLIMADA HOMBRE, fotografía 1",
+        "alt": "MUSCULOSA DRY FIT HOMBRE, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -3047,7 +3053,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-1212b0be16a80bbae0d2792a-960.webp",
-          "alt": "MUSCULOSA SUBLIMADA HOMBRE, fotografía 1",
+          "alt": "MUSCULOSA DRY FIT HOMBRE, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3063,7 +3069,7 @@
         },
         {
           "src": "images/productos/catalogo-f550d70167ceb89b371c2521-960.webp",
-          "alt": "MUSCULOSA SUBLIMADA HOMBRE, fotografía 2",
+          "alt": "MUSCULOSA DRY FIT HOMBRE, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3079,7 +3085,7 @@
         },
         {
           "src": "images/productos/catalogo-59a2dfd8189cc74c5792de47-960.webp",
-          "alt": "MUSCULOSA SUBLIMADA HOMBRE, fotografía 3",
+          "alt": "MUSCULOSA DRY FIT HOMBRE, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3410,13 +3416,13 @@
     {
       "id": "remera-c-corte-raglan-dry-fit",
       "slug": "remera-c-corte-raglan-dry-fit",
-      "name": "REMERA C_CORTE RAGLAN DRY-FIT",
+      "name": "REMERA C/CORTE RAGLAN DRY-FIT",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-8831dbbae6d417ca66275742-960.webp",
-        "alt": "REMERA C_CORTE RAGLAN DRY-FIT, fotografía 1",
+        "alt": "REMERA C/CORTE RAGLAN DRY-FIT, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -3433,7 +3439,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-8831dbbae6d417ca66275742-960.webp",
-          "alt": "REMERA C_CORTE RAGLAN DRY-FIT, fotografía 1",
+          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3449,7 +3455,7 @@
         },
         {
           "src": "images/productos/catalogo-e5c99a054a11a41bc01af4f2-960.webp",
-          "alt": "REMERA C_CORTE RAGLAN DRY-FIT, fotografía 2",
+          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3465,7 +3471,7 @@
         },
         {
           "src": "images/productos/catalogo-eb37c10669860719a89118b4-960.webp",
-          "alt": "REMERA C_CORTE RAGLAN DRY-FIT, fotografía 3",
+          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3482,15 +3488,15 @@
       ]
     },
     {
-      "id": "remera-c-cortte-jersey-hombre",
-      "slug": "remera-c-cortte-jersey-hombre",
-      "name": "REMERA C_CORTTE JERSEY HOMBRE",
+      "id": "remera-c-corte-jersey-hombre",
+      "slug": "remera-c-corte-jersey-hombre",
+      "name": "REMERA C/CORTE JERSEY HOMBRE",
       "categoryIds": [
         "urban"
       ],
       "image": {
         "src": "images/productos/catalogo-db0c88505ff17a335956afef-960.webp",
-        "alt": "REMERA C_CORTTE JERSEY HOMBRE, fotografía 1",
+        "alt": "REMERA C/CORTE JERSEY HOMBRE, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -3507,7 +3513,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-db0c88505ff17a335956afef-960.webp",
-          "alt": "REMERA C_CORTTE JERSEY HOMBRE, fotografía 1",
+          "alt": "REMERA C/CORTE JERSEY HOMBRE, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3523,7 +3529,7 @@
         },
         {
           "src": "images/productos/catalogo-a3b73e92c8d303f53c8026f4-960.webp",
-          "alt": "REMERA C_CORTTE JERSEY HOMBRE, fotografía 2",
+          "alt": "REMERA C/CORTE JERSEY HOMBRE, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3539,7 +3545,7 @@
         },
         {
           "src": "images/productos/catalogo-50d653aadeb4e25667f6e084-960.webp",
-          "alt": "REMERA C_CORTTE JERSEY HOMBRE, fotografía 3",
+          "alt": "REMERA C/CORTE JERSEY HOMBRE, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3796,13 +3802,13 @@
     {
       "id": "rompeviento-glasgow-c-capucha",
       "slug": "rompeviento-glasgow-c-capucha",
-      "name": "ROMPEVIENTO GLASGOW C_CAPUCHA",
+      "name": "ROMPEVIENTO GLASGOW C/CAPUCHA",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-d95fd6deab33453c9e90cb18-960.webp",
-        "alt": "ROMPEVIENTO GLASGOW C_CAPUCHA, fotografía 1",
+        "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -3819,7 +3825,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-d95fd6deab33453c9e90cb18-960.webp",
-          "alt": "ROMPEVIENTO GLASGOW C_CAPUCHA, fotografía 1",
+          "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3835,7 +3841,7 @@
         },
         {
           "src": "images/productos/catalogo-c706a6fa6ca61e55070b3337-960.webp",
-          "alt": "ROMPEVIENTO GLASGOW C_CAPUCHA, fotografía 2",
+          "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3851,7 +3857,7 @@
         },
         {
           "src": "images/productos/catalogo-e3bd19ef0eb5b1af2dc88b48-960.webp",
-          "alt": "ROMPEVIENTO GLASGOW C_CAPUCHA, fotografía 3",
+          "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3870,13 +3876,13 @@
     {
       "id": "short-c-corte-wave",
       "slug": "short-c-corte-wave",
-      "name": "SHORT C_CORTE WAVE",
+      "name": "SHORT C/CORTE WAVE",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-a32dc5deb11f58bcc3efd296-960.webp",
-        "alt": "SHORT C_CORTE WAVE, fotografía 1",
+        "alt": "SHORT C/CORTE WAVE, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -3893,7 +3899,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-a32dc5deb11f58bcc3efd296-960.webp",
-          "alt": "SHORT C_CORTE WAVE, fotografía 1",
+          "alt": "SHORT C/CORTE WAVE, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3909,7 +3915,7 @@
         },
         {
           "src": "images/productos/catalogo-2a9933a966f99f4effb5e697-960.webp",
-          "alt": "SHORT C_CORTE WAVE, fotografía 2",
+          "alt": "SHORT C/CORTE WAVE, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3925,7 +3931,7 @@
         },
         {
           "src": "images/productos/catalogo-d2a93cd41fe1c579f15b0677-960.webp",
-          "alt": "SHORT C_CORTE WAVE, fotografía 3",
+          "alt": "SHORT C/CORTE WAVE, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3944,13 +3950,13 @@
     {
       "id": "short-fitness-c-calza-mujer",
       "slug": "short-fitness-c-calza-mujer",
-      "name": "SHORT FITNESS C_CALZA MUJER",
+      "name": "SHORT FITNESS C/CALZA MUJER",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-7146fa802af17c499bb8895c-960.webp",
-        "alt": "SHORT FITNESS C_CALZA MUJER, fotografía 1",
+        "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -3967,7 +3973,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-7146fa802af17c499bb8895c-960.webp",
-          "alt": "SHORT FITNESS C_CALZA MUJER, fotografía 1",
+          "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3983,7 +3989,7 @@
         },
         {
           "src": "images/productos/catalogo-f66c0850564d139e856a0401-960.webp",
-          "alt": "SHORT FITNESS C_CALZA MUJER, fotografía 2",
+          "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -3999,7 +4005,7 @@
         },
         {
           "src": "images/productos/catalogo-57bc78108dc9d00bca1b26ca-960.webp",
-          "alt": "SHORT FITNESS C_CALZA MUJER, fotografía 3",
+          "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4015,7 +4021,7 @@
         },
         {
           "src": "images/productos/catalogo-60bd15f97cbd6eec90e76ad0-960.webp",
-          "alt": "SHORT FITNESS C_CALZA MUJER, fotografía 4",
+          "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 4",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4108,13 +4114,13 @@
     {
       "id": "buzo-canguro-c-corte-new-line",
       "slug": "buzo-canguro-c-corte-new-line",
-      "name": "BUZO CANGURO C_CORTE NEW LINE",
+      "name": "BUZO CANGURO C/CORTE NEW LINE",
       "categoryIds": [
         "institutions"
       ],
       "image": {
         "src": "images/productos/catalogo-b3ccde6a1b2d6d8632be9bc1-960.webp",
-        "alt": "BUZO CANGURO C_CORTE NEW LINE, fotografía 1",
+        "alt": "BUZO CANGURO C/CORTE NEW LINE, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -4131,7 +4137,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-b3ccde6a1b2d6d8632be9bc1-960.webp",
-          "alt": "BUZO CANGURO C_CORTE NEW LINE, fotografía 1",
+          "alt": "BUZO CANGURO C/CORTE NEW LINE, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4147,7 +4153,7 @@
         },
         {
           "src": "images/productos/catalogo-05081b8af56f2b53aae58504-960.webp",
-          "alt": "BUZO CANGURO C_CORTE NEW LINE, fotografía 2",
+          "alt": "BUZO CANGURO C/CORTE NEW LINE, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4163,7 +4169,7 @@
         },
         {
           "src": "images/productos/catalogo-f36b0fdfda04f55855380f28-960.webp",
-          "alt": "BUZO CANGURO C_CORTE NEW LINE, fotografía 3",
+          "alt": "BUZO CANGURO C/CORTE NEW LINE, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4504,13 +4510,13 @@
     {
       "id": "campera-canguro-c-corte-raglan-air",
       "slug": "campera-canguro-c-corte-raglan-air",
-      "name": "CAMPERA CANGURO C_CORTE RAGLAN AIR",
+      "name": "CAMPERA CANGURO C/CORTE RAGLAN AIR",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-c71941367b4e0dc2fb2104aa-960.webp",
-        "alt": "CAMPERA CANGURO C_CORTE RAGLAN AIR, fotografía 1",
+        "alt": "CAMPERA CANGURO C/CORTE RAGLAN AIR, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -4527,7 +4533,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-c71941367b4e0dc2fb2104aa-960.webp",
-          "alt": "CAMPERA CANGURO C_CORTE RAGLAN AIR, fotografía 1",
+          "alt": "CAMPERA CANGURO C/CORTE RAGLAN AIR, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4543,7 +4549,7 @@
         },
         {
           "src": "images/productos/catalogo-8afa8de6be2e53074be7a59c-960.webp",
-          "alt": "CAMPERA CANGURO C_CORTE RAGLAN AIR, fotografía 2",
+          "alt": "CAMPERA CANGURO C/CORTE RAGLAN AIR, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4560,15 +4566,15 @@
       ]
     },
     {
-      "id": "campera-canguro-c-corte-reglan-rugby",
-      "slug": "campera-canguro-c-corte-reglan-rugby",
-      "name": "CAMPERA CANGURO C_CORTE REGLAN",
+      "id": "campera-canguro-c-corte-RANGLAN-rugby",
+      "slug": "campera-canguro-c-corte-RANGLAN-rugby",
+      "name": "CAMPERA CANGURO C/CORTE RANGLAN",
       "categoryIds": [
         "rugby"
       ],
       "image": {
         "src": "images/productos/catalogo-990b9ab8ed557204814d2708-960.webp",
-        "alt": "CAMPERA CANGURO C_CORTE REGLAN, fotografía 1",
+        "alt": "CAMPERA CANGURO C/CORTE RANGLAN, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -4585,7 +4591,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-990b9ab8ed557204814d2708-960.webp",
-          "alt": "CAMPERA CANGURO C_CORTE REGLAN, fotografía 1",
+          "alt": "CAMPERA CANGURO C/CORTE RANGLAN, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4602,15 +4608,15 @@
       ]
     },
     {
-      "id": "campera-canguro-c-corte-reglan-training",
-      "slug": "campera-canguro-c-corte-reglan-training",
-      "name": "CAMPERA CANGURO C_CORTE REGLAN",
+      "id": "campera-canguro-c-corte-RANGLAN-training",
+      "slug": "campera-canguro-c-corte-RANGLAN-training",
+      "name": "CAMPERA CANGURO C/CORTE RANGLAN",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-93f40717d6310eb7d9dec5b7-960.webp",
-        "alt": "CAMPERA CANGURO C_CORTE REGLAN, fotografía 1",
+        "alt": "CAMPERA CANGURO C/CORTE RANGLAN, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -4627,7 +4633,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-93f40717d6310eb7d9dec5b7-960.webp",
-          "alt": "CAMPERA CANGURO C_CORTE REGLAN, fotografía 1",
+          "alt": "CAMPERA CANGURO C/CORTE RANGLAN, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4643,7 +4649,7 @@
         },
         {
           "src": "images/productos/catalogo-3b6af99fa0373dd1e119e079-960.webp",
-          "alt": "CAMPERA CANGURO C_CORTE REGLAN, fotografía 2",
+          "alt": "CAMPERA CANGURO C/CORTE RANGLAN, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4794,13 +4800,13 @@
     {
       "id": "chomba-c-corte-cut",
       "slug": "chomba-c-corte-cut",
-      "name": "CHOMBA C_CORTE CUT",
+      "name": "CHOMBA C/CORTE CUT",
       "categoryIds": [
         "urban"
       ],
       "image": {
         "src": "images/productos/catalogo-f8321e9f0415e5c04fd1dc10-960.webp",
-        "alt": "CHOMBA C_CORTE CUT, fotografía 1",
+        "alt": "CHOMBA C/CORTE CUT, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -4817,7 +4823,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-f8321e9f0415e5c04fd1dc10-960.webp",
-          "alt": "CHOMBA C_CORTE CUT, fotografía 1",
+          "alt": "CHOMBA C/CORTE CUT, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4833,7 +4839,7 @@
         },
         {
           "src": "images/productos/catalogo-74e6fb7e55a2c9abef51cf8f-960.webp",
-          "alt": "CHOMBA C_CORTE CUT, fotografía 2",
+          "alt": "CHOMBA C/CORTE CUT, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4849,7 +4855,7 @@
         },
         {
           "src": "images/productos/catalogo-659d887f3e98942016f8a368-960.webp",
-          "alt": "CHOMBA C_CORTE CUT, fotografía 3",
+          "alt": "CHOMBA C/CORTE CUT, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4868,13 +4874,13 @@
     {
       "id": "chomba-c-corte-partex",
       "slug": "chomba-c-corte-partex",
-      "name": "CHOMBA C_CORTE PARTEX",
+      "name": "CHOMBA C/CORTE PARTEX",
       "categoryIds": [
         "institutions"
       ],
       "image": {
         "src": "images/productos/catalogo-29cb143ecc171863a636e831-960.webp",
-        "alt": "CHOMBA C_CORTE PARTEX, fotografía 1",
+        "alt": "CHOMBA C/CORTE PARTEX, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -4891,7 +4897,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-29cb143ecc171863a636e831-960.webp",
-          "alt": "CHOMBA C_CORTE PARTEX, fotografía 1",
+          "alt": "CHOMBA C/CORTE PARTEX, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4907,7 +4913,7 @@
         },
         {
           "src": "images/productos/catalogo-34986e6a156afa8fcc21e4e1-960.webp",
-          "alt": "CHOMBA C_CORTE PARTEX, fotografía 2",
+          "alt": "CHOMBA C/CORTE PARTEX, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4923,7 +4929,7 @@
         },
         {
           "src": "images/productos/catalogo-ca2c27aca0b99ec2ed5e1c78-960.webp",
-          "alt": "CHOMBA C_CORTE PARTEX, fotografía 3",
+          "alt": "CHOMBA C/CORTE PARTEX, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4942,13 +4948,13 @@
     {
       "id": "chomba-c-corte-raglan",
       "slug": "chomba-c-corte-raglan",
-      "name": "CHOMBA C_CORTE RAGLAN",
+      "name": "CHOMBA C/CORTE RAGLAN",
       "categoryIds": [
         "institutions"
       ],
       "image": {
         "src": "images/productos/catalogo-472fc7be6b4da4a933289298-960.webp",
-        "alt": "CHOMBA C_CORTE RAGLAN, fotografía 1",
+        "alt": "CHOMBA C/CORTE RAGLAN, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -4965,7 +4971,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-472fc7be6b4da4a933289298-960.webp",
-          "alt": "CHOMBA C_CORTE RAGLAN, fotografía 1",
+          "alt": "CHOMBA C/CORTE RAGLAN, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4981,7 +4987,7 @@
         },
         {
           "src": "images/productos/catalogo-6bea67017bb6f82937f9084e-960.webp",
-          "alt": "CHOMBA C_CORTE RAGLAN, fotografía 2",
+          "alt": "CHOMBA C/CORTE RAGLAN, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -4997,7 +5003,7 @@
         },
         {
           "src": "images/productos/catalogo-cae85dcb688bd7e489a60297-960.webp",
-          "alt": "CHOMBA C_CORTE RAGLAN, fotografía 3",
+          "alt": "CHOMBA C/CORTE RAGLAN, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -5090,13 +5096,13 @@
     {
       "id": "jogguer-essential",
       "slug": "jogguer-essential",
-      "name": "JOGGUER ESSENTIAL",
+      "name": "JOGGER ESSENTIAL",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-0107894e38a9c16674906b27-960.webp",
-        "alt": "JOGGUER ESSENTIAL, fotografía 1",
+        "alt": "JOGGER ESSENTIAL, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -5113,7 +5119,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-0107894e38a9c16674906b27-960.webp",
-          "alt": "JOGGUER ESSENTIAL, fotografía 1",
+          "alt": "JOGGER ESSENTIAL, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -5129,7 +5135,7 @@
         },
         {
           "src": "images/productos/catalogo-df44b3675ca2e94efa7ef51e-960.webp",
-          "alt": "JOGGUER ESSENTIAL, fotografía 2",
+          "alt": "JOGGER ESSENTIAL, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -5145,7 +5151,7 @@
         },
         {
           "src": "images/productos/catalogo-b8436ab47b887f98bff93fd4-896.webp",
-          "alt": "JOGGUER ESSENTIAL, fotografía 3",
+          "alt": "JOGGER ESSENTIAL, fotografía 3",
           "width": 896,
           "height": 1200,
           "variants": [
@@ -5236,15 +5242,15 @@
       ]
     },
     {
-      "id": "pantalon-clasicc-gabardina",
-      "slug": "pantalon-clasicc-gabardina",
-      "name": "PANTALON CLASICC GABARDINA",
+      "id": "pantalon-CLASSIC-gabardina",
+      "slug": "pantalon-CLASSIC-gabardina",
+      "name": "PANTALON CLASSIC GABARDINA",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-731e964261cf7fc01cc57483-960.webp",
-        "alt": "PANTALON CLASICC GABARDINA, fotografía 1",
+        "alt": "PANTALON CLASSIC GABARDINA, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -5261,7 +5267,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-731e964261cf7fc01cc57483-960.webp",
-          "alt": "PANTALON CLASICC GABARDINA, fotografía 1",
+          "alt": "PANTALON CLASSIC GABARDINA, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -5277,7 +5283,7 @@
         },
         {
           "src": "images/productos/catalogo-d11e65c63476292bcea54a3a-960.webp",
-          "alt": "PANTALON CLASICC GABARDINA, fotografía 2",
+          "alt": "PANTALON CLASSIC GABARDINA, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -5293,7 +5299,7 @@
         },
         {
           "src": "images/productos/catalogo-ab0e08eba179b0a78f0e648e-960.webp",
-          "alt": "PANTALON CLASICC GABARDINA, fotografía 3",
+          "alt": "PANTALON CLASSIC GABARDINA, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -5386,13 +5392,13 @@
     {
       "id": "rompeviento-running-c-capucha",
       "slug": "rompeviento-running-c-capucha",
-      "name": "ROMPEVIENTO RUNNING C_CAPUCHA",
+      "name": "ROMPEVIENTO RUNNING C/CAPUCHA",
       "categoryIds": [
         "training"
       ],
       "image": {
         "src": "images/productos/catalogo-ce3a24b83e458a4a35f45336-960.webp",
-        "alt": "ROMPEVIENTO RUNNING C_CAPUCHA, fotografía 1",
+        "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
@@ -5409,7 +5415,7 @@
       "gallery": [
         {
           "src": "images/productos/catalogo-ce3a24b83e458a4a35f45336-960.webp",
-          "alt": "ROMPEVIENTO RUNNING C_CAPUCHA, fotografía 1",
+          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -5425,7 +5431,7 @@
         },
         {
           "src": "images/productos/catalogo-033f7a5136c4be7260329e48-960.webp",
-          "alt": "ROMPEVIENTO RUNNING C_CAPUCHA, fotografía 2",
+          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, fotografía 2",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -5441,7 +5447,7 @@
         },
         {
           "src": "images/productos/catalogo-60012e2e669f3d0da9d9f0de-960.webp",
-          "alt": "ROMPEVIENTO RUNNING C_CAPUCHA, fotografía 3",
+          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, fotografía 3",
           "width": 960,
           "height": 1286,
           "variants": [
