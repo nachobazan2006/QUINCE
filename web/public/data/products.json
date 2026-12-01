@@ -793,8 +793,14 @@
               "width": 504,
               "height": 1017,
               "variants": [
-                { "src": "images/productos/pollera-hockey-calza-blanca-frente-levantada-480.webp", "width": 480 },
-                { "src": "images/productos/pollera-hockey-calza-blanca-frente-levantada-504.webp", "width": 504 }
+                {
+                  "src": "images/productos/pollera-hockey-calza-blanca-frente-levantada-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/pollera-hockey-calza-blanca-frente-levantada-504.webp",
+                  "width": 504
+                }
               ]
             },
             {
@@ -803,8 +809,14 @@
               "width": 504,
               "height": 1017,
               "variants": [
-                { "src": "images/productos/pollera-hockey-calza-blanca-lateral-480.webp", "width": 480 },
-                { "src": "images/productos/pollera-hockey-calza-blanca-lateral-504.webp", "width": 504 }
+                {
+                  "src": "images/productos/pollera-hockey-calza-blanca-lateral-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/pollera-hockey-calza-blanca-lateral-504.webp",
+                  "width": 504
+                }
               ]
             },
             {
@@ -1565,66 +1577,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-4fb5caa3cfcf8e51d525adee-960.webp",
-        "alt": "MOCHILA URBAN, fotografía 1",
+        "src": "images/productos/sin-escudos-mochila-urban-1-960.webp",
+        "alt": "MOCHILA URBAN, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-4fb5caa3cfcf8e51d525adee-480.webp",
+            "src": "images/productos/sin-escudos-mochila-urban-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-4fb5caa3cfcf8e51d525adee-960.webp",
+            "src": "images/productos/sin-escudos-mochila-urban-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-4fb5caa3cfcf8e51d525adee-960.webp",
-          "alt": "MOCHILA URBAN, fotografía 1",
+          "src": "images/productos/sin-escudos-mochila-urban-1-960.webp",
+          "alt": "MOCHILA URBAN, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-4fb5caa3cfcf8e51d525adee-480.webp",
+              "src": "images/productos/sin-escudos-mochila-urban-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-4fb5caa3cfcf8e51d525adee-960.webp",
+              "src": "images/productos/sin-escudos-mochila-urban-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-1aaf6b3d6a2709e0f8a20f90-960.webp",
-          "alt": "MOCHILA URBAN, fotografía 2",
+          "src": "images/productos/sin-escudos-mochila-urban-2-960.webp",
+          "alt": "MOCHILA URBAN, vista lateral",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-1aaf6b3d6a2709e0f8a20f90-480.webp",
+              "src": "images/productos/sin-escudos-mochila-urban-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-1aaf6b3d6a2709e0f8a20f90-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-d55e7d5d62fa03c021b49c8a-960.webp",
-          "alt": "MOCHILA URBAN, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-d55e7d5d62fa03c021b49c8a-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-d55e7d5d62fa03c021b49c8a-960.webp",
+              "src": "images/productos/sin-escudos-mochila-urban-2-960.webp",
               "width": 960
             }
           ]
@@ -2025,66 +2021,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-31a711dd53feab22f13b76f6-960.webp",
-        "alt": "BUZO CANGURO BASIC, fotografía 1",
+        "src": "images/productos/sin-escudos-buzo-canguro-basic-1-960.webp",
+        "alt": "BUZO CANGURO BASIC, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-31a711dd53feab22f13b76f6-480.webp",
+            "src": "images/productos/sin-escudos-buzo-canguro-basic-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-31a711dd53feab22f13b76f6-960.webp",
+            "src": "images/productos/sin-escudos-buzo-canguro-basic-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-31a711dd53feab22f13b76f6-960.webp",
-          "alt": "BUZO CANGURO BASIC, fotografía 1",
+          "src": "images/productos/sin-escudos-buzo-canguro-basic-1-960.webp",
+          "alt": "BUZO CANGURO BASIC, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-31a711dd53feab22f13b76f6-480.webp",
+              "src": "images/productos/sin-escudos-buzo-canguro-basic-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-31a711dd53feab22f13b76f6-960.webp",
+              "src": "images/productos/sin-escudos-buzo-canguro-basic-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-56953530f6f4a4fad7acc765-960.webp",
-          "alt": "BUZO CANGURO BASIC, fotografía 2",
+          "src": "images/productos/sin-escudos-buzo-canguro-basic-2-960.webp",
+          "alt": "BUZO CANGURO BASIC, detalle de la capucha",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-56953530f6f4a4fad7acc765-480.webp",
+              "src": "images/productos/sin-escudos-buzo-canguro-basic-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-56953530f6f4a4fad7acc765-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-6ef41ce3b0ab582d1696cf98-960.webp",
-          "alt": "BUZO CANGURO BASIC, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-6ef41ce3b0ab582d1696cf98-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-6ef41ce3b0ab582d1696cf98-960.webp",
+              "src": "images/productos/sin-escudos-buzo-canguro-basic-2-960.webp",
               "width": 960
             }
           ]
@@ -2173,82 +2153,82 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-281d0d5a96f72e348efc78dd-960.webp",
-        "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 1",
+        "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-1-960.webp",
+        "alt": "BUZO MANGA RANGLAN ESSENTIAL, vista frontal",
         "width": 960,
-        "height": 1286,
+        "height": 1720,
         "variants": [
           {
-            "src": "images/productos/catalogo-281d0d5a96f72e348efc78dd-480.webp",
+            "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-281d0d5a96f72e348efc78dd-960.webp",
+            "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-281d0d5a96f72e348efc78dd-960.webp",
-          "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 1",
+          "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-1-960.webp",
+          "alt": "BUZO MANGA RANGLAN ESSENTIAL, vista frontal",
           "width": 960,
-          "height": 1286,
+          "height": 1720,
           "variants": [
             {
-              "src": "images/productos/catalogo-281d0d5a96f72e348efc78dd-480.webp",
+              "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-281d0d5a96f72e348efc78dd-960.webp",
+              "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-3c75fdddb0c8feaadb9f5384-960.webp",
-          "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 2",
+          "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-2-960.webp",
+          "alt": "BUZO MANGA RANGLAN ESSENTIAL, vista trasera",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-3c75fdddb0c8feaadb9f5384-480.webp",
+              "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-3c75fdddb0c8feaadb9f5384-960.webp",
+              "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-2-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-2292c21fe588863ed35e1dfa-960.webp",
-          "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 3",
+          "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-3-960.webp",
+          "alt": "BUZO MANGA RANGLAN ESSENTIAL, prenda sin modelo",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-2292c21fe588863ed35e1dfa-480.webp",
+              "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-3-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-2292c21fe588863ed35e1dfa-960.webp",
+              "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-3-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-f0c89c53215a0484b3face31-960.webp",
-          "alt": "BUZO MANGA RANGLAN ESSENTIAL, fotografía 4",
+          "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-4-960.webp",
+          "alt": "BUZO MANGA RANGLAN ESSENTIAL, detalle del cierre",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-f0c89c53215a0484b3face31-480.webp",
+              "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-4-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-f0c89c53215a0484b3face31-960.webp",
+              "src": "images/productos/sin-escudos-buzo-manga-ranglan-essential-4-960.webp",
               "width": 960
             }
           ]
@@ -2411,66 +2391,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-a75f73d1cd1d44b4448ac71e-960.webp",
-        "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, fotografía 1",
+        "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-1-960.webp",
+        "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-a75f73d1cd1d44b4448ac71e-480.webp",
+            "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-a75f73d1cd1d44b4448ac71e-960.webp",
+            "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-a75f73d1cd1d44b4448ac71e-960.webp",
-          "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, fotografía 1",
+          "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-1-960.webp",
+          "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-a75f73d1cd1d44b4448ac71e-480.webp",
+              "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-a75f73d1cd1d44b4448ac71e-960.webp",
+              "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-bac53536a681dcc379c3f83a-960.webp",
-          "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, fotografía 2",
+          "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-2-960.webp",
+          "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, detalle de la capucha",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-bac53536a681dcc379c3f83a-480.webp",
+              "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-bac53536a681dcc379c3f83a-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-13536fc6c5d2f6ee053a65fd-960.webp",
-          "alt": "CAMPERA C/CAPUCHA SOFTSHELL HOMBRE, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-13536fc6c5d2f6ee053a65fd-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-13536fc6c5d2f6ee053a65fd-960.webp",
+              "src": "images/productos/sin-escudos-campera-c-capucha-softshell-hombre-2-960.webp",
               "width": 960
             }
           ]
@@ -2591,66 +2555,34 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-5b66255a14b534f00bbc29e4-960.webp",
-        "alt": "CHUPIN FITNESS, fotografía 1",
+        "src": "images/productos/sin-escudos-chupin-fitness-1-960.webp",
+        "alt": "CHUPIN FITNESS, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-5b66255a14b534f00bbc29e4-480.webp",
+            "src": "images/productos/sin-escudos-chupin-fitness-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-5b66255a14b534f00bbc29e4-960.webp",
+            "src": "images/productos/sin-escudos-chupin-fitness-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-5b66255a14b534f00bbc29e4-960.webp",
-          "alt": "CHUPIN FITNESS, fotografía 1",
+          "src": "images/productos/sin-escudos-chupin-fitness-1-960.webp",
+          "alt": "CHUPIN FITNESS, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-5b66255a14b534f00bbc29e4-480.webp",
+              "src": "images/productos/sin-escudos-chupin-fitness-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-5b66255a14b534f00bbc29e4-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-b5a24cddb6f8836dbdaae896-960.webp",
-          "alt": "CHUPIN FITNESS, fotografía 2",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-b5a24cddb6f8836dbdaae896-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-b5a24cddb6f8836dbdaae896-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-f4b1da5105578691e6db1b21-960.webp",
-          "alt": "CHUPIN FITNESS, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-f4b1da5105578691e6db1b21-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-f4b1da5105578691e6db1b21-960.webp",
+              "src": "images/productos/sin-escudos-chupin-fitness-1-960.webp",
               "width": 960
             }
           ]
@@ -2665,66 +2597,50 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-35956bc1facbfe52fcb17ab5-960.webp",
-        "alt": "CHUPIN GIANLU MUJER, fotografía 1",
+        "src": "images/productos/sin-escudos-chupin-gianlu-mujer-1-960.webp",
+        "alt": "CHUPIN GIANLU MUJER, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-35956bc1facbfe52fcb17ab5-480.webp",
+            "src": "images/productos/sin-escudos-chupin-gianlu-mujer-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-35956bc1facbfe52fcb17ab5-960.webp",
+            "src": "images/productos/sin-escudos-chupin-gianlu-mujer-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-35956bc1facbfe52fcb17ab5-960.webp",
-          "alt": "CHUPIN GIANLU MUJER, fotografía 1",
+          "src": "images/productos/sin-escudos-chupin-gianlu-mujer-1-960.webp",
+          "alt": "CHUPIN GIANLU MUJER, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-35956bc1facbfe52fcb17ab5-480.webp",
+              "src": "images/productos/sin-escudos-chupin-gianlu-mujer-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-35956bc1facbfe52fcb17ab5-960.webp",
+              "src": "images/productos/sin-escudos-chupin-gianlu-mujer-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-786a328efadf0e443bd7f079-960.webp",
-          "alt": "CHUPIN GIANLU MUJER, fotografía 2",
+          "src": "images/productos/sin-escudos-chupin-gianlu-mujer-2-960.webp",
+          "alt": "CHUPIN GIANLU MUJER, vista lateral",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-786a328efadf0e443bd7f079-480.webp",
+              "src": "images/productos/sin-escudos-chupin-gianlu-mujer-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-786a328efadf0e443bd7f079-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-bc0f77c7a471cede86148a29-960.webp",
-          "alt": "CHUPIN GIANLU MUJER, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-bc0f77c7a471cede86148a29-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-bc0f77c7a471cede86148a29-960.webp",
+              "src": "images/productos/sin-escudos-chupin-gianlu-mujer-2-960.webp",
               "width": 960
             }
           ]
@@ -2813,66 +2729,50 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-9b9985d90fd88cc6568a7990-960.webp",
-        "alt": "JOGGING BASIC, fotografía 1",
+        "src": "images/productos/sin-escudos-jogging-basic-1-960.webp",
+        "alt": "JOGGING BASIC, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-9b9985d90fd88cc6568a7990-480.webp",
+            "src": "images/productos/sin-escudos-jogging-basic-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-9b9985d90fd88cc6568a7990-960.webp",
+            "src": "images/productos/sin-escudos-jogging-basic-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-9b9985d90fd88cc6568a7990-960.webp",
-          "alt": "JOGGING BASIC, fotografía 1",
+          "src": "images/productos/sin-escudos-jogging-basic-1-960.webp",
+          "alt": "JOGGING BASIC, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-9b9985d90fd88cc6568a7990-480.webp",
+              "src": "images/productos/sin-escudos-jogging-basic-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-9b9985d90fd88cc6568a7990-960.webp",
+              "src": "images/productos/sin-escudos-jogging-basic-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-6ee1f41e70cdd6c367873a50-960.webp",
-          "alt": "JOGGING BASIC, fotografía 2",
+          "src": "images/productos/sin-escudos-jogging-basic-2-960.webp",
+          "alt": "JOGGING BASIC, vista tres cuartos",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-6ee1f41e70cdd6c367873a50-480.webp",
+              "src": "images/productos/sin-escudos-jogging-basic-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-6ee1f41e70cdd6c367873a50-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-5c795ecb237ee31ef23a04c2-960.webp",
-          "alt": "JOGGING BASIC, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-5c795ecb237ee31ef23a04c2-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-5c795ecb237ee31ef23a04c2-960.webp",
+              "src": "images/productos/sin-escudos-jogging-basic-2-960.webp",
               "width": 960
             }
           ]
@@ -2887,66 +2787,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-a371fe352421cb42f52ca8cf-960.webp",
-        "alt": "MOCHILA TRIAL, fotografía 1",
+        "src": "images/productos/sin-escudos-mochila-trial-1-960.webp",
+        "alt": "MOCHILA TRIAL, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-a371fe352421cb42f52ca8cf-480.webp",
+            "src": "images/productos/sin-escudos-mochila-trial-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-a371fe352421cb42f52ca8cf-960.webp",
+            "src": "images/productos/sin-escudos-mochila-trial-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-a371fe352421cb42f52ca8cf-960.webp",
-          "alt": "MOCHILA TRIAL, fotografía 1",
+          "src": "images/productos/sin-escudos-mochila-trial-1-960.webp",
+          "alt": "MOCHILA TRIAL, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-a371fe352421cb42f52ca8cf-480.webp",
+              "src": "images/productos/sin-escudos-mochila-trial-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-a371fe352421cb42f52ca8cf-960.webp",
+              "src": "images/productos/sin-escudos-mochila-trial-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-c49fbb571ea22646bfd3d74a-960.webp",
-          "alt": "MOCHILA TRIAL, fotografía 2",
+          "src": "images/productos/sin-escudos-mochila-trial-2-960.webp",
+          "alt": "MOCHILA TRIAL, vista lateral",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-c49fbb571ea22646bfd3d74a-480.webp",
+              "src": "images/productos/sin-escudos-mochila-trial-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-c49fbb571ea22646bfd3d74a-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-c77afb55a80dedaff5c18998-960.webp",
-          "alt": "MOCHILA TRIAL, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-c77afb55a80dedaff5c18998-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-c77afb55a80dedaff5c18998-960.webp",
+              "src": "images/productos/sin-escudos-mochila-trial-2-960.webp",
               "width": 960
             }
           ]
@@ -3257,66 +3141,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-bfb7097afd9820dc2ad181fc-960.webp",
-        "alt": "REMERA BASIC, fotografía 1",
+        "src": "images/productos/sin-escudos-remera-basic-1-960.webp",
+        "alt": "REMERA BASIC, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-bfb7097afd9820dc2ad181fc-480.webp",
+            "src": "images/productos/sin-escudos-remera-basic-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-bfb7097afd9820dc2ad181fc-960.webp",
+            "src": "images/productos/sin-escudos-remera-basic-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-bfb7097afd9820dc2ad181fc-960.webp",
-          "alt": "REMERA BASIC, fotografía 1",
+          "src": "images/productos/sin-escudos-remera-basic-1-960.webp",
+          "alt": "REMERA BASIC, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-bfb7097afd9820dc2ad181fc-480.webp",
+              "src": "images/productos/sin-escudos-remera-basic-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-bfb7097afd9820dc2ad181fc-960.webp",
+              "src": "images/productos/sin-escudos-remera-basic-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-c6b4f5eec60073c584aee0a2-960.webp",
-          "alt": "REMERA BASIC, fotografía 2",
+          "src": "images/productos/sin-escudos-remera-basic-2-960.webp",
+          "alt": "REMERA BASIC, vista frontal alternativa",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-c6b4f5eec60073c584aee0a2-480.webp",
+              "src": "images/productos/sin-escudos-remera-basic-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-c6b4f5eec60073c584aee0a2-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-09bb8e69a700d5f9ebe99ddb-960.webp",
-          "alt": "REMERA BASIC, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-09bb8e69a700d5f9ebe99ddb-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-09bb8e69a700d5f9ebe99ddb-960.webp",
+              "src": "images/productos/sin-escudos-remera-basic-2-960.webp",
               "width": 960
             }
           ]
@@ -3331,82 +3199,66 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-1df7d9f411bbe4e67ea9a2c5-960.webp",
-        "alt": "REMERA BASIC DRY FIT, fotografía 1",
+        "src": "images/productos/sin-escudos-remera-basic-dry-fit-1-960.webp",
+        "alt": "REMERA BASIC DRY FIT, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-1df7d9f411bbe4e67ea9a2c5-480.webp",
+            "src": "images/productos/sin-escudos-remera-basic-dry-fit-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-1df7d9f411bbe4e67ea9a2c5-960.webp",
+            "src": "images/productos/sin-escudos-remera-basic-dry-fit-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-1df7d9f411bbe4e67ea9a2c5-960.webp",
-          "alt": "REMERA BASIC DRY FIT, fotografía 1",
+          "src": "images/productos/sin-escudos-remera-basic-dry-fit-1-960.webp",
+          "alt": "REMERA BASIC DRY FIT, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-1df7d9f411bbe4e67ea9a2c5-480.webp",
+              "src": "images/productos/sin-escudos-remera-basic-dry-fit-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-1df7d9f411bbe4e67ea9a2c5-960.webp",
+              "src": "images/productos/sin-escudos-remera-basic-dry-fit-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-74c3fca8ec6f89ede45c2980-960.webp",
-          "alt": "REMERA BASIC DRY FIT, fotografía 2",
+          "src": "images/productos/sin-escudos-remera-basic-dry-fit-2-960.webp",
+          "alt": "REMERA BASIC DRY FIT, vista frontal alternativa",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-74c3fca8ec6f89ede45c2980-480.webp",
+              "src": "images/productos/sin-escudos-remera-basic-dry-fit-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-74c3fca8ec6f89ede45c2980-960.webp",
+              "src": "images/productos/sin-escudos-remera-basic-dry-fit-2-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-57ae3bf7c870f3f4671d45d5-960.webp",
-          "alt": "REMERA BASIC DRY FIT, fotografía 3",
+          "src": "images/productos/sin-escudos-remera-basic-dry-fit-3-960.webp",
+          "alt": "REMERA BASIC DRY FIT, prenda sin modelo",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-57ae3bf7c870f3f4671d45d5-480.webp",
+              "src": "images/productos/sin-escudos-remera-basic-dry-fit-3-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-57ae3bf7c870f3f4671d45d5-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-3d8bb1f9fe648288d70813d1-960.webp",
-          "alt": "REMERA BASIC DRY FIT, fotografía 4",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-3d8bb1f9fe648288d70813d1-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-3d8bb1f9fe648288d70813d1-960.webp",
+              "src": "images/productos/sin-escudos-remera-basic-dry-fit-3-960.webp",
               "width": 960
             }
           ]
@@ -3421,66 +3273,66 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-8831dbbae6d417ca66275742-960.webp",
-        "alt": "REMERA C/CORTE RAGLAN DRY-FIT, fotografía 1",
+        "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
+        "alt": "REMERA C/CORTE RAGLAN DRY-FIT, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-8831dbbae6d417ca66275742-480.webp",
+            "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-8831dbbae6d417ca66275742-960.webp",
+            "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-8831dbbae6d417ca66275742-960.webp",
-          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, fotografía 1",
+          "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
+          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-8831dbbae6d417ca66275742-480.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-8831dbbae6d417ca66275742-960.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-e5c99a054a11a41bc01af4f2-960.webp",
-          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, fotografía 2",
+          "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-2-960.webp",
+          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, vista frontal alternativa",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-e5c99a054a11a41bc01af4f2-480.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-e5c99a054a11a41bc01af4f2-960.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-2-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-eb37c10669860719a89118b4-960.webp",
-          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, fotografía 3",
+          "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-3-960.webp",
+          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, detalle del tejido",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-eb37c10669860719a89118b4-480.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-3-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-eb37c10669860719a89118b4-960.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-3-960.webp",
               "width": 960
             }
           ]
@@ -3495,66 +3347,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-db0c88505ff17a335956afef-960.webp",
-        "alt": "REMERA C/CORTE JERSEY HOMBRE, fotografía 1",
+        "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-1-960.webp",
+        "alt": "REMERA C/CORTE JERSEY HOMBRE, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-db0c88505ff17a335956afef-480.webp",
+            "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-db0c88505ff17a335956afef-960.webp",
+            "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-db0c88505ff17a335956afef-960.webp",
-          "alt": "REMERA C/CORTE JERSEY HOMBRE, fotografía 1",
+          "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-1-960.webp",
+          "alt": "REMERA C/CORTE JERSEY HOMBRE, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-db0c88505ff17a335956afef-480.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-db0c88505ff17a335956afef-960.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-a3b73e92c8d303f53c8026f4-960.webp",
-          "alt": "REMERA C/CORTE JERSEY HOMBRE, fotografía 2",
+          "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-2-960.webp",
+          "alt": "REMERA C/CORTE JERSEY HOMBRE, detalle del frente",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-a3b73e92c8d303f53c8026f4-480.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-a3b73e92c8d303f53c8026f4-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-50d653aadeb4e25667f6e084-960.webp",
-          "alt": "REMERA C/CORTE JERSEY HOMBRE, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-50d653aadeb4e25667f6e084-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-50d653aadeb4e25667f6e084-960.webp",
+              "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-2-960.webp",
               "width": 960
             }
           ]
@@ -3569,66 +3405,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-aed2f5c53b1d4e93202d7940-960.webp",
-        "alt": "REMERA OSLO, fotografía 1",
+        "src": "images/productos/sin-escudos-remera-oslo-1-960.webp",
+        "alt": "REMERA OSLO, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-aed2f5c53b1d4e93202d7940-480.webp",
+            "src": "images/productos/sin-escudos-remera-oslo-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-aed2f5c53b1d4e93202d7940-960.webp",
+            "src": "images/productos/sin-escudos-remera-oslo-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-aed2f5c53b1d4e93202d7940-960.webp",
-          "alt": "REMERA OSLO, fotografía 1",
+          "src": "images/productos/sin-escudos-remera-oslo-1-960.webp",
+          "alt": "REMERA OSLO, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-aed2f5c53b1d4e93202d7940-480.webp",
+              "src": "images/productos/sin-escudos-remera-oslo-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-aed2f5c53b1d4e93202d7940-960.webp",
+              "src": "images/productos/sin-escudos-remera-oslo-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-5158dd927a1299f70397f687-960.webp",
-          "alt": "REMERA OSLO, fotografía 2",
+          "src": "images/productos/sin-escudos-remera-oslo-2-960.webp",
+          "alt": "REMERA OSLO, prenda sin modelo",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-5158dd927a1299f70397f687-480.webp",
+              "src": "images/productos/sin-escudos-remera-oslo-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-5158dd927a1299f70397f687-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-26dad78210d8919077d81f43-960.webp",
-          "alt": "REMERA OSLO, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-26dad78210d8919077d81f43-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-26dad78210d8919077d81f43-960.webp",
+              "src": "images/productos/sin-escudos-remera-oslo-2-960.webp",
               "width": 960
             }
           ]
@@ -3643,66 +3463,66 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-bbb13810dd671b4321863dd6-960.webp",
-        "alt": "REMERA OVERSIZE, fotografía 1",
+        "src": "images/productos/sin-escudos-remera-oversize-1-960.webp",
+        "alt": "REMERA OVERSIZE, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-bbb13810dd671b4321863dd6-480.webp",
+            "src": "images/productos/sin-escudos-remera-oversize-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-bbb13810dd671b4321863dd6-960.webp",
+            "src": "images/productos/sin-escudos-remera-oversize-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-bbb13810dd671b4321863dd6-960.webp",
-          "alt": "REMERA OVERSIZE, fotografía 1",
+          "src": "images/productos/sin-escudos-remera-oversize-1-960.webp",
+          "alt": "REMERA OVERSIZE, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-bbb13810dd671b4321863dd6-480.webp",
+              "src": "images/productos/sin-escudos-remera-oversize-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-bbb13810dd671b4321863dd6-960.webp",
+              "src": "images/productos/sin-escudos-remera-oversize-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-74293e72d169e9257616b400-960.webp",
-          "alt": "REMERA OVERSIZE, fotografía 2",
+          "src": "images/productos/sin-escudos-remera-oversize-2-960.webp",
+          "alt": "REMERA OVERSIZE, vista trasera",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-74293e72d169e9257616b400-480.webp",
+              "src": "images/productos/sin-escudos-remera-oversize-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-74293e72d169e9257616b400-960.webp",
+              "src": "images/productos/sin-escudos-remera-oversize-2-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-eec8c6aff9196c62e180f7c7-960.webp",
-          "alt": "REMERA OVERSIZE, fotografía 3",
+          "src": "images/productos/sin-escudos-remera-oversize-3-960.webp",
+          "alt": "REMERA OVERSIZE, detalle del cuello",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-eec8c6aff9196c62e180f7c7-480.webp",
+              "src": "images/productos/sin-escudos-remera-oversize-3-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-eec8c6aff9196c62e180f7c7-960.webp",
+              "src": "images/productos/sin-escudos-remera-oversize-3-960.webp",
               "width": 960
             }
           ]
@@ -3717,82 +3537,82 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-43730fec557bfc3310c1ce86-960.webp",
-        "alt": "REMERA SIN MANGA, fotografía 1",
+        "src": "images/productos/sin-escudos-remera-sin-manga-1-960.webp",
+        "alt": "REMERA SIN MANGA, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-43730fec557bfc3310c1ce86-480.webp",
+            "src": "images/productos/sin-escudos-remera-sin-manga-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-43730fec557bfc3310c1ce86-960.webp",
+            "src": "images/productos/sin-escudos-remera-sin-manga-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-43730fec557bfc3310c1ce86-960.webp",
-          "alt": "REMERA SIN MANGA, fotografía 1",
+          "src": "images/productos/sin-escudos-remera-sin-manga-1-960.webp",
+          "alt": "REMERA SIN MANGA, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-43730fec557bfc3310c1ce86-480.webp",
+              "src": "images/productos/sin-escudos-remera-sin-manga-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-43730fec557bfc3310c1ce86-960.webp",
+              "src": "images/productos/sin-escudos-remera-sin-manga-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-ddd0762b88d121fefa270d91-960.webp",
-          "alt": "REMERA SIN MANGA, fotografía 2",
+          "src": "images/productos/sin-escudos-remera-sin-manga-2-960.webp",
+          "alt": "REMERA SIN MANGA, vista trasera",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-ddd0762b88d121fefa270d91-480.webp",
+              "src": "images/productos/sin-escudos-remera-sin-manga-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-ddd0762b88d121fefa270d91-960.webp",
+              "src": "images/productos/sin-escudos-remera-sin-manga-2-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-4e7e7d26417dcab9175a900f-960.webp",
-          "alt": "REMERA SIN MANGA, fotografía 3",
+          "src": "images/productos/sin-escudos-remera-sin-manga-3-960.webp",
+          "alt": "REMERA SIN MANGA, prenda sin modelo",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-4e7e7d26417dcab9175a900f-480.webp",
+              "src": "images/productos/sin-escudos-remera-sin-manga-3-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-4e7e7d26417dcab9175a900f-960.webp",
+              "src": "images/productos/sin-escudos-remera-sin-manga-3-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-d53a0bd3a685fac0b292cb51-960.webp",
-          "alt": "REMERA SIN MANGA, fotografía 4",
+          "src": "images/productos/sin-escudos-remera-sin-manga-4-960.webp",
+          "alt": "REMERA SIN MANGA, detalle del frente",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-d53a0bd3a685fac0b292cb51-480.webp",
+              "src": "images/productos/sin-escudos-remera-sin-manga-4-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-d53a0bd3a685fac0b292cb51-960.webp",
+              "src": "images/productos/sin-escudos-remera-sin-manga-4-960.webp",
               "width": 960
             }
           ]
@@ -3807,66 +3627,50 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-d95fd6deab33453c9e90cb18-960.webp",
-        "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, fotografía 1",
+        "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-1-960.webp",
+        "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-d95fd6deab33453c9e90cb18-480.webp",
+            "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-d95fd6deab33453c9e90cb18-960.webp",
+            "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-d95fd6deab33453c9e90cb18-960.webp",
-          "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, fotografía 1",
+          "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-1-960.webp",
+          "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-d95fd6deab33453c9e90cb18-480.webp",
+              "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-d95fd6deab33453c9e90cb18-960.webp",
+              "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-c706a6fa6ca61e55070b3337-960.webp",
-          "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, fotografía 2",
+          "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-2-960.webp",
+          "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, capucha en uso",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-c706a6fa6ca61e55070b3337-480.webp",
+              "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-c706a6fa6ca61e55070b3337-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-e3bd19ef0eb5b1af2dc88b48-960.webp",
-          "alt": "ROMPEVIENTO GLASGOW C/CAPUCHA, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-e3bd19ef0eb5b1af2dc88b48-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-e3bd19ef0eb5b1af2dc88b48-960.webp",
+              "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-2-960.webp",
               "width": 960
             }
           ]
@@ -3881,66 +3685,50 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-a32dc5deb11f58bcc3efd296-960.webp",
-        "alt": "SHORT C/CORTE WAVE, fotografía 1",
+        "src": "images/productos/sin-escudos-short-c-corte-wave-1-960.webp",
+        "alt": "SHORT C/CORTE WAVE, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-a32dc5deb11f58bcc3efd296-480.webp",
+            "src": "images/productos/sin-escudos-short-c-corte-wave-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-a32dc5deb11f58bcc3efd296-960.webp",
+            "src": "images/productos/sin-escudos-short-c-corte-wave-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-a32dc5deb11f58bcc3efd296-960.webp",
-          "alt": "SHORT C/CORTE WAVE, fotografía 1",
+          "src": "images/productos/sin-escudos-short-c-corte-wave-1-960.webp",
+          "alt": "SHORT C/CORTE WAVE, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-a32dc5deb11f58bcc3efd296-480.webp",
+              "src": "images/productos/sin-escudos-short-c-corte-wave-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-a32dc5deb11f58bcc3efd296-960.webp",
+              "src": "images/productos/sin-escudos-short-c-corte-wave-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-2a9933a966f99f4effb5e697-960.webp",
-          "alt": "SHORT C/CORTE WAVE, fotografía 2",
+          "src": "images/productos/sin-escudos-short-c-corte-wave-2-960.webp",
+          "alt": "SHORT C/CORTE WAVE, vista lateral",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-2a9933a966f99f4effb5e697-480.webp",
+              "src": "images/productos/sin-escudos-short-c-corte-wave-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-2a9933a966f99f4effb5e697-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-d2a93cd41fe1c579f15b0677-960.webp",
-          "alt": "SHORT C/CORTE WAVE, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-d2a93cd41fe1c579f15b0677-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-d2a93cd41fe1c579f15b0677-960.webp",
+              "src": "images/productos/sin-escudos-short-c-corte-wave-2-960.webp",
               "width": 960
             }
           ]
@@ -3955,82 +3743,82 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-7146fa802af17c499bb8895c-960.webp",
-        "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 1",
+        "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-1-960.webp",
+        "alt": "SHORT FITNESS C/CALZA MUJER, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-7146fa802af17c499bb8895c-480.webp",
+            "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-7146fa802af17c499bb8895c-960.webp",
+            "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-7146fa802af17c499bb8895c-960.webp",
-          "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 1",
+          "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-1-960.webp",
+          "alt": "SHORT FITNESS C/CALZA MUJER, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-7146fa802af17c499bb8895c-480.webp",
+              "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-7146fa802af17c499bb8895c-960.webp",
+              "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-f66c0850564d139e856a0401-960.webp",
-          "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 2",
+          "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-2-960.webp",
+          "alt": "SHORT FITNESS C/CALZA MUJER, vista lateral",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-f66c0850564d139e856a0401-480.webp",
+              "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-f66c0850564d139e856a0401-960.webp",
+              "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-2-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-57bc78108dc9d00bca1b26ca-960.webp",
-          "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 3",
+          "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-3-960.webp",
+          "alt": "SHORT FITNESS C/CALZA MUJER, vista tres cuartos",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-57bc78108dc9d00bca1b26ca-480.webp",
+              "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-3-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-57bc78108dc9d00bca1b26ca-960.webp",
+              "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-3-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-60bd15f97cbd6eec90e76ad0-960.webp",
-          "alt": "SHORT FITNESS C/CALZA MUJER, fotografía 4",
+          "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-4-960.webp",
+          "alt": "SHORT FITNESS C/CALZA MUJER, detalle de la calza interior",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-60bd15f97cbd6eec90e76ad0-480.webp",
+              "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-4-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-60bd15f97cbd6eec90e76ad0-960.webp",
+              "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-4-960.webp",
               "width": 960
             }
           ]
@@ -4193,50 +3981,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-febd4a4e2cbf8d9d1ec4b4b0-960.webp",
-        "alt": "BUZO CANGURO OVERSIZE, fotografía 1",
+        "src": "images/productos/sin-escudos-buzo-canguro-oversize-1-960.webp",
+        "alt": "BUZO CANGURO OVERSIZE, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-febd4a4e2cbf8d9d1ec4b4b0-480.webp",
+            "src": "images/productos/sin-escudos-buzo-canguro-oversize-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-febd4a4e2cbf8d9d1ec4b4b0-960.webp",
+            "src": "images/productos/sin-escudos-buzo-canguro-oversize-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-febd4a4e2cbf8d9d1ec4b4b0-960.webp",
-          "alt": "BUZO CANGURO OVERSIZE, fotografía 1",
+          "src": "images/productos/sin-escudos-buzo-canguro-oversize-1-960.webp",
+          "alt": "BUZO CANGURO OVERSIZE, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-febd4a4e2cbf8d9d1ec4b4b0-480.webp",
+              "src": "images/productos/sin-escudos-buzo-canguro-oversize-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-febd4a4e2cbf8d9d1ec4b4b0-960.webp",
+              "src": "images/productos/sin-escudos-buzo-canguro-oversize-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-f98731bae10c69ea6755eb3f-960.webp",
-          "alt": "BUZO CANGURO OVERSIZE, fotografía 2",
+          "src": "images/productos/sin-escudos-buzo-canguro-oversize-2-960.webp",
+          "alt": "BUZO CANGURO OVERSIZE, vista trasera",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-f98731bae10c69ea6755eb3f-480.webp",
+              "src": "images/productos/sin-escudos-buzo-canguro-oversize-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-f98731bae10c69ea6755eb3f-960.webp",
+              "src": "images/productos/sin-escudos-buzo-canguro-oversize-2-960.webp",
               "width": 960
             }
           ]
@@ -4515,50 +4303,34 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-c71941367b4e0dc2fb2104aa-960.webp",
-        "alt": "CAMPERA CANGURO C/CORTE RAGLAN AIR, fotografía 1",
+        "src": "images/productos/sin-escudos-campera-canguro-c-corte-raglan-air-1-960.webp",
+        "alt": "CAMPERA CANGURO C/CORTE RAGLAN AIR, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-c71941367b4e0dc2fb2104aa-480.webp",
+            "src": "images/productos/sin-escudos-campera-canguro-c-corte-raglan-air-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-c71941367b4e0dc2fb2104aa-960.webp",
+            "src": "images/productos/sin-escudos-campera-canguro-c-corte-raglan-air-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-c71941367b4e0dc2fb2104aa-960.webp",
-          "alt": "CAMPERA CANGURO C/CORTE RAGLAN AIR, fotografía 1",
+          "src": "images/productos/sin-escudos-campera-canguro-c-corte-raglan-air-1-960.webp",
+          "alt": "CAMPERA CANGURO C/CORTE RAGLAN AIR, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-c71941367b4e0dc2fb2104aa-480.webp",
+              "src": "images/productos/sin-escudos-campera-canguro-c-corte-raglan-air-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-c71941367b4e0dc2fb2104aa-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-8afa8de6be2e53074be7a59c-960.webp",
-          "alt": "CAMPERA CANGURO C/CORTE RAGLAN AIR, fotografía 2",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-8afa8de6be2e53074be7a59c-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-8afa8de6be2e53074be7a59c-960.webp",
+              "src": "images/productos/sin-escudos-campera-canguro-c-corte-raglan-air-1-960.webp",
               "width": 960
             }
           ]
@@ -4731,66 +4503,50 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-60b02e0f310587885091a88d-960.webp",
-        "alt": "CHOMBA BASICA JERSEY, fotografía 1",
+        "src": "images/productos/sin-escudos-chomba-basica-jersey-1-960.webp",
+        "alt": "CHOMBA BASICA JERSEY, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-60b02e0f310587885091a88d-480.webp",
+            "src": "images/productos/sin-escudos-chomba-basica-jersey-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-60b02e0f310587885091a88d-960.webp",
+            "src": "images/productos/sin-escudos-chomba-basica-jersey-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-60b02e0f310587885091a88d-960.webp",
-          "alt": "CHOMBA BASICA JERSEY, fotografía 1",
+          "src": "images/productos/sin-escudos-chomba-basica-jersey-1-960.webp",
+          "alt": "CHOMBA BASICA JERSEY, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-60b02e0f310587885091a88d-480.webp",
+              "src": "images/productos/sin-escudos-chomba-basica-jersey-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-60b02e0f310587885091a88d-960.webp",
+              "src": "images/productos/sin-escudos-chomba-basica-jersey-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-ce1d6e2a014207ceb5cb4fb9-960.webp",
-          "alt": "CHOMBA BASICA JERSEY, fotografía 2",
+          "src": "images/productos/sin-escudos-chomba-basica-jersey-2-960.webp",
+          "alt": "CHOMBA BASICA JERSEY, detalle del cuello",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-ce1d6e2a014207ceb5cb4fb9-480.webp",
+              "src": "images/productos/sin-escudos-chomba-basica-jersey-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-ce1d6e2a014207ceb5cb4fb9-960.webp",
-              "width": 960
-            }
-          ]
-        },
-        {
-          "src": "images/productos/catalogo-c75961d2a5fc81104aaf532f-960.webp",
-          "alt": "CHOMBA BASICA JERSEY, fotografía 3",
-          "width": 960,
-          "height": 1286,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-c75961d2a5fc81104aaf532f-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-c75961d2a5fc81104aaf532f-960.webp",
+              "src": "images/productos/sin-escudos-chomba-basica-jersey-2-960.webp",
               "width": 960
             }
           ]
@@ -4805,66 +4561,66 @@
         "urban"
       ],
       "image": {
-        "src": "images/productos/catalogo-f8321e9f0415e5c04fd1dc10-960.webp",
-        "alt": "CHOMBA C/CORTE CUT, fotografía 1",
+        "src": "images/productos/sin-escudos-chomba-c-corte-cut-1-960.webp",
+        "alt": "CHOMBA C/CORTE CUT, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-f8321e9f0415e5c04fd1dc10-480.webp",
+            "src": "images/productos/sin-escudos-chomba-c-corte-cut-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-f8321e9f0415e5c04fd1dc10-960.webp",
+            "src": "images/productos/sin-escudos-chomba-c-corte-cut-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-f8321e9f0415e5c04fd1dc10-960.webp",
-          "alt": "CHOMBA C/CORTE CUT, fotografía 1",
+          "src": "images/productos/sin-escudos-chomba-c-corte-cut-1-960.webp",
+          "alt": "CHOMBA C/CORTE CUT, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-f8321e9f0415e5c04fd1dc10-480.webp",
+              "src": "images/productos/sin-escudos-chomba-c-corte-cut-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-f8321e9f0415e5c04fd1dc10-960.webp",
+              "src": "images/productos/sin-escudos-chomba-c-corte-cut-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-74e6fb7e55a2c9abef51cf8f-960.webp",
-          "alt": "CHOMBA C/CORTE CUT, fotografía 2",
+          "src": "images/productos/sin-escudos-chomba-c-corte-cut-2-960.webp",
+          "alt": "CHOMBA C/CORTE CUT, vista trasera",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-74e6fb7e55a2c9abef51cf8f-480.webp",
+              "src": "images/productos/sin-escudos-chomba-c-corte-cut-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-74e6fb7e55a2c9abef51cf8f-960.webp",
+              "src": "images/productos/sin-escudos-chomba-c-corte-cut-2-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-659d887f3e98942016f8a368-960.webp",
-          "alt": "CHOMBA C/CORTE CUT, fotografía 3",
+          "src": "images/productos/sin-escudos-chomba-c-corte-cut-3-960.webp",
+          "alt": "CHOMBA C/CORTE CUT, detalle del tejido",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-659d887f3e98942016f8a368-480.webp",
+              "src": "images/productos/sin-escudos-chomba-c-corte-cut-3-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-659d887f3e98942016f8a368-960.webp",
+              "src": "images/productos/sin-escudos-chomba-c-corte-cut-3-960.webp",
               "width": 960
             }
           ]
@@ -5397,66 +5153,143 @@
         "training"
       ],
       "image": {
-        "src": "images/productos/catalogo-ce3a24b83e458a4a35f45336-960.webp",
-        "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, fotografía 1",
+        "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-1-960.webp",
+        "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, vista frontal",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-ce3a24b83e458a4a35f45336-480.webp",
+            "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-1-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-ce3a24b83e458a4a35f45336-960.webp",
+            "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-1-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-ce3a24b83e458a4a35f45336-960.webp",
-          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, fotografía 1",
+          "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-1-960.webp",
+          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-ce3a24b83e458a4a35f45336-480.webp",
+              "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-1-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-ce3a24b83e458a4a35f45336-960.webp",
+              "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-1-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-033f7a5136c4be7260329e48-960.webp",
-          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, fotografía 2",
+          "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-2-960.webp",
+          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, vista frontal alternativa",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-033f7a5136c4be7260329e48-480.webp",
+              "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-2-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-033f7a5136c4be7260329e48-960.webp",
+              "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-2-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-60012e2e669f3d0da9d9f0de-960.webp",
-          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, fotografía 3",
+          "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-3-960.webp",
+          "alt": "ROMPEVIENTO RUNNING C/CAPUCHA, vista trasera",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-60012e2e669f3d0da9d9f0de-480.webp",
+              "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-3-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-60012e2e669f3d0da9d9f0de-960.webp",
+              "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-3-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camperon",
+      "slug": "camperon",
+      "name": "CAMPERON",
+      "categoryIds": [
+        "futbol",
+        "rugby",
+        "hockey-femenino",
+        "hockey-masculino"
+      ],
+      "image": {
+        "src": "images/productos/sin-escudos-camperon-1-960.webp",
+        "alt": "CAMPERON, vista frontal",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/sin-escudos-camperon-1-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/sin-escudos-camperon-1-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/sin-escudos-camperon-1-960.webp",
+          "alt": "CAMPERON, vista frontal",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/sin-escudos-camperon-1-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/sin-escudos-camperon-1-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/sin-escudos-camperon-2-960.webp",
+          "alt": "CAMPERON, vista trasera",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/sin-escudos-camperon-2-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/sin-escudos-camperon-2-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/sin-escudos-camperon-3-960.webp",
+          "alt": "CAMPERON, detalle del frente",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/sin-escudos-camperon-3-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/sin-escudos-camperon-3-960.webp",
               "width": 960
             }
           ]
