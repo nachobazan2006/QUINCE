@@ -13,6 +13,7 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
   const [conMouse, setConMouse] = useState(false);
   const [conFoco, setConFoco] = useState(false);
   const destino = useRef(null);
+  const sentido = useRef(1);
   const total = puntos.length;
   const activo = habilitado && total > 1;
 
@@ -65,12 +66,10 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
     if (!activo || !elemento || puntos[siguiente] === undefined) return;
     destino.current = puntos[siguiente];
     setIndice(siguiente);
-    // Al reiniciar la vuelta no atravesamos todas las posiciones en reversa.
-    const vuelta = Math.abs(siguiente - indice) === total - 1;
-    elemento.scrollTo({ left: destino.current, behavior: reducido || vuelta ? 'instant' : 'smooth' });
-  }, [tira, activo, puntos, indice, total, reducido]);
+    elemento.scrollTo({ left: destino.current, behavior: reducido ? 'instant' : 'smooth' });
+  }, [tira, activo, puntos, reducido]);
 
-  const mover = paso => irA((indice + paso + total) % total);
+  const mover = paso => irA(Math.max(0, Math.min(total - 1, indice + paso)));
   const sincronizar = () => {
     const actual = tira.current.scrollLeft;
     if (destino.current !== null) {
@@ -83,7 +82,11 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
 
   useEffect(() => {
     if (!activo || reducido || !visible || !pestanaVisible || conMouse || conFoco) return;
-    const reloj = window.setTimeout(() => irA((indice + 1) % total), INTERVALO_MS);
+    const reloj = window.setTimeout(() => {
+      if (indice === 0) sentido.current = 1;
+      else if (indice === total - 1) sentido.current = -1;
+      irA(indice + sentido.current);
+    }, INTERVALO_MS);
     return () => window.clearTimeout(reloj);
   }, [activo, reducido, visible, pestanaVisible, conMouse, conFoco, indice, total, irA]);
 

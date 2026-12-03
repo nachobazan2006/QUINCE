@@ -98,7 +98,7 @@ export default function PortadaInicio({ categorias, etiqueta = 'Colecciones', pr
     {carrusel.activo && <>
       {[-1, 1].map(paso => <button key={paso} type="button" aria-controls={id}
         className={`flecha-carrusel-escritorio flecha-carrusel-${paso < 0 ? 'anterior' : 'siguiente'}`}
-        aria-label={paso < 0 ? 'Deporte anterior' : 'Siguiente deporte'} onClick={() => carrusel.mover(paso)}>
+        aria-label={paso < 0 ? 'Deporte anterior' : 'Siguiente deporte'} disabled={paso < 0 ? carrusel.indice === 0 : carrusel.indice === carrusel.total - 1} onClick={() => carrusel.mover(paso)}>
         <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"
           stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d={paso < 0 ? 'm15 5-7 7 7 7' : 'm9 5 7 7-7 7'} />
