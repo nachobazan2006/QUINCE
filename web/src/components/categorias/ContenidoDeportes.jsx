@@ -7,7 +7,9 @@ import useProductos from '../../hooks/useProductos.js';
 export default function ContenidoDeportes({ categoria, categorias }) {
   const inicio = useData('home');
   const productos = useProductos();
-  const disciplinas = categoria.childIds.map(id => categorias.find(item => item.id === id)).filter(Boolean);
+  const disciplinas = categoria.childIds.map(id => categorias.find(item => item.id === id))
+    .filter(Boolean).map(disciplina => disciplina.sportsBannerImage
+      ? { ...disciplina, image: disciplina.sportsBannerImage } : disciplina);
   return <>
     <PortadaInicio categorias={disciplinas} etiqueta={categoria.name} principal indicadoresEnTodas />
     <DataState state={inicio}>{datos => {

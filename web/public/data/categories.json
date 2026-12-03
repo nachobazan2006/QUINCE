@@ -270,7 +270,23 @@
       },
       "view": "collection",
       "designStatus": "ready",
-      "coverContrast": true
+      "coverContrast": true,
+      "sportsBannerImage": {
+        "src": "images/categorias/basquet-636.webp",
+        "alt": "Jugador de básquet de Instituto con camiseta roja y blanca y pelota",
+        "width": 636,
+        "height": 1028,
+        "variants": [
+          {
+            "src": "images/categorias/basquet-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/categorias/basquet-636.webp",
+            "width": 636
+          }
+        ]
+      }
     },
     {
       "id": "running",
