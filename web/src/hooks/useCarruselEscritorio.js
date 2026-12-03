@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-const INTERVALO_MS = 3000;
+const INTERVALO_MS = 4000;
 const cercano = (puntos, actual) => puntos.reduce((mejor, punto, indice) =>
   Math.abs(punto - actual) < Math.abs(puntos[mejor] - actual) ? indice : mejor, 0);
 
