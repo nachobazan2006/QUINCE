@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-const INTERVALO_MS = 6000;
+const INTERVALO_MS = 3000;
 const cercano = (puntos, actual) => puntos.reduce((mejor, punto, indice) =>
   Math.abs(punto - actual) < Math.abs(puntos[mejor] - actual) ? indice : mejor, 0);
 
@@ -12,7 +12,6 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
   const [pestanaVisible, setPestanaVisible] = useState(false);
   const [conMouse, setConMouse] = useState(false);
   const [conFoco, setConFoco] = useState(false);
-  const [manual, setManual] = useState(false);
   const destino = useRef(null);
   const total = puntos.length;
   const activo = habilitado && total > 1;
@@ -61,10 +60,9 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
     };
   }, [tira, habilitado, cantidad]);
 
-  const irA = useCallback((siguiente, porUsuario = true) => {
+  const irA = useCallback((siguiente) => {
     const elemento = tira.current;
     if (!activo || !elemento || puntos[siguiente] === undefined) return;
-    if (porUsuario) setManual(true);
     destino.current = puntos[siguiente];
     setIndice(siguiente);
     // Al reiniciar la vuelta no atravesamos todas las posiciones en reversa.
@@ -81,16 +79,13 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
     }
     setIndice(cercano(puntos, actual));
   };
-  const pasarAManual = () => {
-    destino.current = null;
-    setManual(true);
-  };
+  const interrumpirDesplazamiento = () => { destino.current = null; };
 
   useEffect(() => {
-    if (!activo || reducido || !visible || !pestanaVisible || conMouse || conFoco || manual) return;
-    const reloj = window.setTimeout(() => irA((indice + 1) % total, false), INTERVALO_MS);
+    if (!activo || reducido || !visible || !pestanaVisible || conMouse || conFoco) return;
+    const reloj = window.setTimeout(() => irA((indice + 1) % total), INTERVALO_MS);
     return () => window.clearTimeout(reloj);
-  }, [activo, reducido, visible, pestanaVisible, conMouse, conFoco, manual, indice, total, irA]);
+  }, [activo, reducido, visible, pestanaVisible, conMouse, conFoco, indice, total, irA]);
 
-  return { activo, indice, total, mover, irA, sincronizar, pasarAManual, setConMouse, setConFoco };
+  return { activo, indice, total, mover, irA, sincronizar, interrumpirDesplazamiento, setConMouse, setConFoco };
 }
