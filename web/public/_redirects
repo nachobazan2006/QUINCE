@@ -1,0 +1,9 @@
+# las rutas de React cargan index.html sin cambiar la URL
+/catalogo                 /index.html  200
+/nosotros                 /index.html  200
+/deportes                 /index.html  200
+/deportes/:disciplina      /index.html  200
+/training                 /index.html  200
+/urbano                   /index.html  200
+/instituciones            /index.html  200
+/productos/:slug          /index.html  200

@@ -91,7 +91,7 @@ Entregar el **contenido de `web/dist/`**, que incluye `index.html`, assets compi
 
 Para alojar bajo una subcarpeta, por ejemplo `/quince/`, cambiar `base` en `vite.config.js` antes de compilar, o ejecutar `npm run build -- --base=/quince/`. `BrowserRouter.basename` y las URLs de fetch usan `import.meta.env.BASE_URL`. Los enlaces del router son internos y relativos a esa base; las rutas de imágenes futuras se resolverán con `resourceUrl()`.
 
-El servidor estático debe servir los archivos reales primero y devolver `index.html` para rutas SPA internas, por ejemplo `/deportes/rugby`. **No devolver HTML para JSON o assets inexistentes**: allí corresponde HTTP 404. Configuración concreta pendiente del hosting; no se configuró uno. La vista 404 del cliente no determina por sí misma el código HTTP del servidor.
+Netlify lee `public/_redirects`, que Vite copia a la raíz de `dist/`. Las reglas sirven `index.html` al pegar o recargar una URL interna como `/deportes/rugby`, sin cambiar la dirección. Las rutas de datos y recursos quedan fuera de las reglas: un JSON o recurso inexistente sigue respondiendo HTTP 404. Al sumar una nueva familia de páginas, agregá su ruta a `_redirects`; las disciplinas nuevas debajo de Deportes ya quedan cubiertas.
 
 ## Validación ejecutada
 

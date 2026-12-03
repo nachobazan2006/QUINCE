@@ -40,6 +40,18 @@
           "label": "Fútbol",
           "href": "/deportes/futbol",
           "children": []
+        },
+        {
+          "id": "basquet",
+          "label": "Básquet",
+          "href": "/deportes/basquet",
+          "children": []
+        },
+        {
+          "id": "running",
+          "label": "Running",
+          "href": "/deportes/running",
+          "children": []
         }
       ]
     },

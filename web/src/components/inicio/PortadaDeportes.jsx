@@ -46,7 +46,7 @@ export default function PortadaDeportes({ categoria, disciplinas, intervalo, enF
     return () => window.clearTimeout(temporizador);
   }, [activa, intervalo, conMouse, conFoco, movimientoReducido, enPantalla, pestanaVisible, fotos.length]);
 
-  return <article className={`categoria-portada portada-deportes-rotativa${enFocoMovil ? ' portada-en-foco' : ''}`} ref={tarjeta}
+  return <article className={`categoria-portada portada-deportes-rotativa${fotos[activa].coverContrast ? ' portada-rotativa-con-contraste' : ''}${enFocoMovil ? ' portada-en-foco' : ''}`} ref={tarjeta}
     aria-label="Deportes" aria-roledescription="carrusel"
     onPointerEnter={evento => { if (evento.pointerType === 'mouse') cambiarMouse(true); }}
     onPointerLeave={() => cambiarMouse(false)}

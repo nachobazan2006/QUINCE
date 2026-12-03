@@ -485,3 +485,17 @@
     grid-auto-columns: calc((100% - 24px) / 2);
   }
 }
+
+.portada-con-contraste::after,
+.portada-rotativa-con-contraste .ventana-deportes::after {
+  content: '';
+  position: absolute;
+  inset: 42% 0 0;
+  pointer-events: none;
+  background: linear-gradient(transparent, #000c 48%);
+}
+
+.portada-con-contraste .texto-portada,
+.portada-con-contraste .indicadores-escritorio {
+  z-index: 1;
+}

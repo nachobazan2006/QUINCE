@@ -59,7 +59,7 @@ export default function PortadaInicio({ categorias, etiqueta = 'Colecciones', pr
           disciplinas={(categoria.childIds || []).map(id => catalogo.find(item => item.id === id)).filter(item => item?.image)}
           intervalo={Number.isFinite(rotacion.intervalMs) && rotacion.intervalMs >= 5000 ? rotacion.intervalMs : 5000}
           enFocoMovil={indiceEnFoco === indice} />
-        : <article className={`categoria-portada${indiceEnFoco === indice ? ' portada-en-foco' : ''}`} key={categoria.id}>
+        : <article className={`categoria-portada${categoria.coverContrast ? ' portada-con-contraste' : ''}${indiceEnFoco === indice ? ' portada-en-foco' : ''}`} key={categoria.id}>
         <ImagenAdaptable imagen={categoria.image} prioritaria={principal && indice === 0}
           sizes="(min-width: 1024px) 25vw, (min-width: 600px) 50vw, 90vw" />
         <div className="texto-portada">

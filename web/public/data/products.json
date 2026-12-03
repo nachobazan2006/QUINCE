@@ -453,7 +453,11 @@
       "slug": "medias-largas",
       "name": "MEDIAS LARGAS",
       "categoryIds": [
-        "rugby"
+        "rugby",
+        "hockey-masculino",
+        "hockey-femenino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/medias-negras-960.webp",
@@ -844,7 +848,11 @@
       "slug": "bermuda-c-corte-urban",
       "name": "BERMUDA C/CORTE URBAN",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions"
       ],
       "image": {
         "src": "images/productos/bermuda-gris-frente-960.webp",
@@ -1410,7 +1418,11 @@
       "slug": "chupin-urban",
       "name": "CHUPIN URBAN",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-1c76ae7d40dcd1f6237d353c-960.webp",
@@ -1484,7 +1496,8 @@
       "slug": "chupin-urban-mujer",
       "name": "CHUPIN URBAN MUJER",
       "categoryIds": [
-        "urban"
+        "urban",
+        "hockey-femenino"
       ],
       "image": {
         "src": "images/productos/catalogo-21a35c3c75e166565c1cd02a-960.webp",
@@ -1574,7 +1587,13 @@
       "slug": "mochila-urban",
       "name": "MOCHILA URBAN",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "training",
+        "hockey-femenino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-mochila-urban-1-960.webp",
@@ -1854,7 +1873,13 @@
       "slug": "bermuda-c-corte-new-line",
       "name": "BERMUDA C/CORTE NEW LINE",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions",
+        "urban",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-1cce1dc1f6986020e2f2beec-960.webp",
@@ -1928,7 +1953,12 @@
       "slug": "bermuda-heat-rustica",
       "name": "BERMUDA HEAT RUSTICA",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-f33bb3d3d4d713e76a196111-960.webp",
@@ -2076,7 +2106,8 @@
       "slug": "buzo-canguro-RANGLAN-air",
       "name": "BUZO CANGURO RANGLAN AIR",
       "categoryIds": [
-        "urban"
+        "urban",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-fd886e063689bb5bb452ee75-960.webp",
@@ -2240,7 +2271,11 @@
       "slug": "calza-larga-ionex",
       "name": "CALZA LARGA IONEX",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-8db7112d9d5edb9633271446-960.webp",
@@ -2446,7 +2481,11 @@
       "slug": "campera-SOFTSHELL",
       "name": "CAMPERA SOFTSHELL",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions"
       ],
       "image": {
         "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
@@ -2552,7 +2591,11 @@
       "slug": "chupin-fitness",
       "name": "CHUPIN FITNESS",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-chupin-fitness-1-960.webp",
@@ -2652,44 +2695,32 @@
       "slug": "chupin-new-line-hombre",
       "name": "CHUPIN NEW LINE HOMBRE",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
-        "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-896.webp",
-        "alt": "CHUPIN NEW LINE HOMBRE, fotografía 1",
-        "width": 896,
-        "height": 1200,
+        "src": "images/productos/catalogo-43ac94c8c754092507c0aa5a-960.webp",
+        "alt": "CHUPIN NEW LINE HOMBRE, vista de costado",
+        "width": 960,
+        "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-480.webp",
+            "src": "images/productos/catalogo-43ac94c8c754092507c0aa5a-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-896.webp",
-            "width": 896
+            "src": "images/productos/catalogo-43ac94c8c754092507c0aa5a-960.webp",
+            "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-896.webp",
-          "alt": "CHUPIN NEW LINE HOMBRE, fotografía 1",
-          "width": 896,
-          "height": 1200,
-          "variants": [
-            {
-              "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-480.webp",
-              "width": 480
-            },
-            {
-              "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-896.webp",
-              "width": 896
-            }
-          ]
-        },
-        {
           "src": "images/productos/catalogo-43ac94c8c754092507c0aa5a-960.webp",
-          "alt": "CHUPIN NEW LINE HOMBRE, fotografía 2",
+          "alt": "CHUPIN NEW LINE HOMBRE, vista de costado",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2705,7 +2736,7 @@
         },
         {
           "src": "images/productos/catalogo-ef623037b1d3015ed6640fda-960.webp",
-          "alt": "CHUPIN NEW LINE HOMBRE, fotografía 3",
+          "alt": "CHUPIN NEW LINE HOMBRE, vista frontal",
           "width": 960,
           "height": 1286,
           "variants": [
@@ -2716,6 +2747,22 @@
             {
               "src": "images/productos/catalogo-ef623037b1d3015ed6640fda-960.webp",
               "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-896.webp",
+          "alt": "CHUPIN NEW LINE HOMBRE, vista trasera",
+          "width": 896,
+          "height": 1200,
+          "variants": [
+            {
+              "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/catalogo-50064fe1a00f19d3444a08c4-896.webp",
+              "width": 896
             }
           ]
         }
@@ -2784,7 +2831,13 @@
       "slug": "mochila-trial",
       "name": "MOCHILA TRIAL",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "training",
+        "hockey-femenino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-mochila-trial-1-960.webp",
@@ -2842,7 +2895,12 @@
       "slug": "musculosa-jersey-hombre",
       "name": "MUSCULOSA JERSEY HOMBRE",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "urban",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-d008e911d13b94f713a8cf78-960.webp",
@@ -2916,7 +2974,12 @@
       "slug": "musculosa-sublimada-hombre",
       "name": "MUSCULOSA DRY FIT HOMBRE",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "urban",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-1212b0be16a80bbae0d2792a-960.webp",
@@ -3064,7 +3127,8 @@
       "slug": "pantalon-cozy-mujer",
       "name": "PANTALON COZY MUJER",
       "categoryIds": [
-        "urban"
+        "urban",
+        "hockey-femenino"
       ],
       "image": {
         "src": "images/productos/catalogo-212bb0c754ceb20549fa531a-960.webp",
@@ -3138,7 +3202,12 @@
       "slug": "remera-basic",
       "name": "REMERA BASIC",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "training",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-remera-basic-1-960.webp",
@@ -3196,7 +3265,11 @@
       "slug": "remera-basic-dry-fit",
       "name": "REMERA BASIC DRY FIT",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-remera-basic-dry-fit-1-960.webp",
@@ -3270,7 +3343,11 @@
       "slug": "remera-c-corte-raglan-dry-fit",
       "name": "REMERA C/CORTE RAGLAN DRY-FIT",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
@@ -3344,7 +3421,12 @@
       "slug": "remera-c-corte-jersey-hombre",
       "name": "REMERA C/CORTE JERSEY HOMBRE",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "training",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-remera-c-corte-jersey-hombre-1-960.webp",
@@ -3402,7 +3484,12 @@
       "slug": "remera-oslo",
       "name": "REMERA OSLO",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "training",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-remera-oslo-1-960.webp",
@@ -3460,7 +3547,12 @@
       "slug": "remera-oversize",
       "name": "REMERA OVERSIZE",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "training",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-remera-oversize-1-960.webp",
@@ -3534,7 +3626,11 @@
       "slug": "remera-sin-manga",
       "name": "REMERA SIN MANGA",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-remera-sin-manga-1-960.webp",
@@ -3624,7 +3720,11 @@
       "slug": "rompeviento-glasgow-c-capucha",
       "name": "ROMPEVIENTO GLASGOW C/CAPUCHA",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-rompeviento-glasgow-c-capucha-1-960.webp",
@@ -3682,7 +3782,8 @@
       "slug": "short-c-corte-wave",
       "name": "SHORT C/CORTE WAVE",
       "categoryIds": [
-        "training"
+        "training",
+        "hockey-femenino"
       ],
       "image": {
         "src": "images/productos/sin-escudos-short-c-corte-wave-1-960.webp",
@@ -3740,7 +3841,8 @@
       "slug": "short-fitness-c-calza-mujer",
       "name": "SHORT FITNESS C/CALZA MUJER",
       "categoryIds": [
-        "training"
+        "training",
+        "hockey-femenino"
       ],
       "image": {
         "src": "images/productos/sin-escudos-short-fitness-c-calza-mujer-1-960.webp",
@@ -3830,7 +3932,11 @@
       "slug": "termica-hombre",
       "name": "TERMICA HOMBRE",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-c5c2a626a61bcaccadc53fdf-960.webp",
@@ -3978,7 +4084,12 @@
       "slug": "buzo-canguro-oversize",
       "name": "BUZO CANGURO OVERSIZE",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-buzo-canguro-oversize-1-960.webp",
@@ -4036,7 +4147,8 @@
       "slug": "buzo-medio-cierre",
       "name": "BUZO MEDIO CIERRE",
       "categoryIds": [
-        "rugby"
+        "rugby",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-54fcba245d63fc1cb7e67b48-960.webp",
@@ -4110,7 +4222,11 @@
       "slug": "camisa-oxford-manga-corta",
       "name": "CAMISA OXFORD MANGA CORTA",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions"
       ],
       "image": {
         "src": "images/productos/catalogo-5a30f43fb33c572afd499e00-960.webp",
@@ -4184,7 +4300,11 @@
       "slug": "camisa-oxford-manga-larga",
       "name": "CAMISA OXFORD MANGA LARGA",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions"
       ],
       "image": {
         "src": "images/productos/catalogo-4a2e6e63c3602e9b092bb509-960.webp",
@@ -4300,7 +4420,13 @@
       "slug": "campera-canguro-c-corte-raglan-air",
       "name": "CAMPERA CANGURO C/CORTE RAGLAN AIR",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions",
+        "urban",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-campera-canguro-c-corte-raglan-air-1-960.webp",
@@ -4342,37 +4468,58 @@
       "slug": "campera-canguro-c-corte-RANGLAN-rugby",
       "name": "CAMPERA CANGURO C/CORTE RANGLAN",
       "categoryIds": [
-        "rugby"
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions",
+        "urban",
+        "basquet"
       ],
       "image": {
-        "src": "images/productos/catalogo-990b9ab8ed557204814d2708-960.webp",
+        "src": "images/productos/catalogo-93f40717d6310eb7d9dec5b7-960.webp",
         "alt": "CAMPERA CANGURO C/CORTE RANGLAN, fotografía 1",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/catalogo-990b9ab8ed557204814d2708-480.webp",
+            "src": "images/productos/catalogo-93f40717d6310eb7d9dec5b7-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-990b9ab8ed557204814d2708-960.webp",
+            "src": "images/productos/catalogo-93f40717d6310eb7d9dec5b7-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-990b9ab8ed557204814d2708-960.webp",
+          "src": "images/productos/catalogo-93f40717d6310eb7d9dec5b7-960.webp",
           "alt": "CAMPERA CANGURO C/CORTE RANGLAN, fotografía 1",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/catalogo-990b9ab8ed557204814d2708-480.webp",
+              "src": "images/productos/catalogo-93f40717d6310eb7d9dec5b7-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-990b9ab8ed557204814d2708-960.webp",
+              "src": "images/productos/catalogo-93f40717d6310eb7d9dec5b7-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/catalogo-3b6af99fa0373dd1e119e079-960.webp",
+          "alt": "CAMPERA CANGURO C/CORTE RANGLAN, fotografía 2",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/catalogo-3b6af99fa0373dd1e119e079-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/catalogo-3b6af99fa0373dd1e119e079-960.webp",
               "width": 960
             }
           ]
@@ -4442,7 +4589,13 @@
       "slug": "chomba-basica-dry-fit",
       "name": "CHOMBA BASICA DRY-FIT",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions",
+        "urban",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-607cbdb04da9467d374fbb72-960.webp",
@@ -4500,7 +4653,12 @@
       "slug": "chomba-basica-jersey",
       "name": "CHOMBA BASICA JERSEY",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-chomba-basica-jersey-1-960.webp",
@@ -4558,7 +4716,12 @@
       "slug": "chomba-c-corte-cut",
       "name": "CHOMBA C/CORTE CUT",
       "categoryIds": [
-        "urban"
+        "urban",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "institutions",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-chomba-c-corte-cut-1-960.webp",
@@ -4632,7 +4795,12 @@
       "slug": "chomba-c-corte-partex",
       "name": "CHOMBA C/CORTE PARTEX",
       "categoryIds": [
-        "institutions"
+        "institutions",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "urban",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-29cb143ecc171863a636e831-960.webp",
@@ -4706,7 +4874,12 @@
       "slug": "chomba-c-corte-raglan",
       "name": "CHOMBA C/CORTE RAGLAN",
       "categoryIds": [
-        "institutions"
+        "institutions",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "urban",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-472fc7be6b4da4a933289298-960.webp",
@@ -4780,7 +4953,10 @@
       "slug": "chupin-black",
       "name": "CHUPIN BLACK",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol"
       ],
       "image": {
         "src": "images/productos/catalogo-d5ac56ef8878c300e4e965dc-896.webp",
@@ -4854,7 +5030,10 @@
       "slug": "jogguer-essential",
       "name": "JOGGER ESSENTIAL",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "urban"
       ],
       "image": {
         "src": "images/productos/catalogo-0107894e38a9c16674906b27-960.webp",
@@ -5002,7 +5181,10 @@
       "slug": "pantalon-CLASSIC-gabardina",
       "name": "PANTALON CLASSIC GABARDINA",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "urban"
       ],
       "image": {
         "src": "images/productos/catalogo-731e964261cf7fc01cc57483-960.webp",
@@ -5076,7 +5258,11 @@
       "slug": "remera-con-corte-running-hombre",
       "name": "REMERA CON CORTE RUNNING HOMBRE",
       "categoryIds": [
-        "rugby"
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "training",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/catalogo-943a6ed7a0dafb168818d4d3-960.webp",
@@ -5150,7 +5336,11 @@
       "slug": "rompeviento-running-c-capucha",
       "name": "ROMPEVIENTO RUNNING C/CAPUCHA",
       "categoryIds": [
-        "training"
+        "training",
+        "rugby",
+        "hockey-masculino",
+        "futbol",
+        "basquet"
       ],
       "image": {
         "src": "images/productos/sin-escudos-rompeviento-running-c-capucha-1-960.webp",
@@ -5290,6 +5480,601 @@
             },
             {
               "src": "images/productos/sin-escudos-camperon-3-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camiseta-basquet-basic",
+      "slug": "camiseta-basquet-basic",
+      "name": "CAMISETA BASQUET BASIC",
+      "categoryIds": [
+        "basquet"
+      ],
+      "image": {
+        "src": "images/productos/camiseta-basquet-basic-frente-960.webp",
+        "alt": "Frente de camiseta roja y blanca de básquet Basic",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/camiseta-basquet-basic-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/camiseta-basquet-basic-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/camiseta-basquet-basic-frente-960.webp",
+          "alt": "Frente de camiseta roja y blanca de básquet Basic",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/camiseta-basquet-basic-frente-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/camiseta-basquet-basic-frente-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/camiseta-basquet-basic-dorso-960.webp",
+          "alt": "Espalda de camiseta roja de básquet Basic",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/camiseta-basquet-basic-dorso-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/camiseta-basquet-basic-dorso-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/camiseta-basquet-basic-sin-modelo-960.webp",
+          "alt": "Camiseta de básquet Basic roja y blanca sin modelo",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/camiseta-basquet-basic-sin-modelo-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/camiseta-basquet-basic-sin-modelo-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camiseta-basquet-phoenix",
+      "slug": "camiseta-basquet-phoenix",
+      "name": "CAMISETA BASQUET PHOENIX",
+      "categoryIds": [
+        "basquet"
+      ],
+      "image": {
+        "src": "images/productos/camiseta-basquet-phoenix-frente-960.webp",
+        "alt": "Frente de camiseta gris de básquet Phoenix",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/camiseta-basquet-phoenix-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/camiseta-basquet-phoenix-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/camiseta-basquet-phoenix-frente-960.webp",
+          "alt": "Frente de camiseta gris de básquet Phoenix",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/camiseta-basquet-phoenix-frente-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/camiseta-basquet-phoenix-frente-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/camiseta-basquet-phoenix-costado-960.webp",
+          "alt": "Vista de tres cuartos de camiseta gris de básquet Phoenix",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/camiseta-basquet-phoenix-costado-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/camiseta-basquet-phoenix-costado-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/camiseta-basquet-phoenix-dorso-960.webp",
+          "alt": "Espalda de camiseta gris de básquet Phoenix",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/camiseta-basquet-phoenix-dorso-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/camiseta-basquet-phoenix-dorso-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/camiseta-basquet-phoenix-sin-modelo-960.webp",
+          "alt": "Camiseta gris de básquet Phoenix sin modelo",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/camiseta-basquet-phoenix-sin-modelo-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/camiseta-basquet-phoenix-sin-modelo-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chomba-corte-puma",
+      "slug": "chomba-corte-puma",
+      "name": "CHOMBA C/CORTE PUMA",
+      "categoryIds": [
+        "hockey-femenino",
+        "institutions"
+      ],
+      "image": {
+        "src": "images/productos/chomba-corte-puma-frente-960.webp",
+        "alt": "Frente de chomba blanca con corte Puma",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/chomba-corte-puma-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/chomba-corte-puma-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/chomba-corte-puma-frente-960.webp",
+          "alt": "Frente de chomba blanca con corte Puma",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/chomba-corte-puma-frente-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/chomba-corte-puma-frente-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/chomba-corte-puma-dorso-960.webp",
+          "alt": "Espalda de chomba blanca con corte Puma",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/chomba-corte-puma-dorso-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/chomba-corte-puma-dorso-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/chomba-corte-puma-detalle-960.webp",
+          "alt": "Detalle de cuello y bordados de la chomba Puma",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/chomba-corte-puma-detalle-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/chomba-corte-puma-detalle-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pantorrilleras",
+      "slug": "pantorrilleras",
+      "name": "PANTORRILLERAS",
+      "categoryIds": [
+        "rugby",
+        "hockey-femenino",
+        "hockey-masculino",
+        "futbol",
+        "basquet",
+        "running",
+        "training"
+      ],
+      "image": {
+        "src": "images/productos/pantorrilleras-sin-modelo-960.webp",
+        "alt": "Par de pantorrilleras negras sin modelo",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/pantorrilleras-sin-modelo-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/pantorrilleras-sin-modelo-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/pantorrilleras-sin-modelo-960.webp",
+          "alt": "Par de pantorrilleras negras sin modelo",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/pantorrilleras-sin-modelo-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/pantorrilleras-sin-modelo-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/pantorrilleras-puestas-960.webp",
+          "alt": "Pantorrilleras oscuras puestas",
+          "width": 960,
+          "height": 1720,
+          "variants": [
+            {
+              "src": "images/productos/pantorrilleras-puestas-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/pantorrilleras-puestas-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/pantorrilleras-detalle-960.webp",
+          "alt": "Vista en ángulo de las pantorrilleras negras",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/pantorrilleras-detalle-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/pantorrilleras-detalle-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remera-corte-dry-fit",
+      "slug": "remera-corte-dry-fit",
+      "name": "REMERA C/CORTE DRY-FIT",
+      "categoryIds": [
+        "rugby",
+        "hockey-femenino",
+        "hockey-masculino",
+        "futbol",
+        "basquet",
+        "running",
+        "training"
+      ],
+      "image": {
+        "src": "images/productos/remera-corte-dry-fit-frente-960.webp",
+        "alt": "Frente de remera Dry-Fit verde y negra",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/remera-corte-dry-fit-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/remera-corte-dry-fit-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/remera-corte-dry-fit-frente-960.webp",
+          "alt": "Frente de remera Dry-Fit verde y negra",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/remera-corte-dry-fit-frente-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/remera-corte-dry-fit-frente-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/remera-corte-dry-fit-dorso-960.webp",
+          "alt": "Espalda de remera Dry-Fit verde y negra",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/remera-corte-dry-fit-dorso-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/remera-corte-dry-fit-dorso-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/remera-corte-dry-fit-sin-modelo-960.webp",
+          "alt": "Remera Dry-Fit verde y negra sin modelo",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/remera-corte-dry-fit-sin-modelo-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/remera-corte-dry-fit-sin-modelo-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remera-corte-running-dry-fit-hombre",
+      "slug": "remera-corte-running-dry-fit-hombre",
+      "name": "REMERA C/CORTE RUNNING DRY-FIT HOMBRE",
+      "categoryIds": [
+        "running"
+      ],
+      "image": {
+        "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-960.webp",
+        "alt": "Frente de remera gris Running Dry-Fit de hombre",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-960.webp",
+          "alt": "Frente de remera gris Running Dry-Fit de hombre",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-basquet-hombre",
+      "slug": "short-basquet-hombre",
+      "name": "SHORT BASQUET HOMBRE",
+      "categoryIds": [
+        "basquet"
+      ],
+      "image": {
+        "src": "images/productos/short-basquet-hombre-frente-960.webp",
+        "alt": "Frente del short negro de básquet de hombre",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/short-basquet-hombre-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/short-basquet-hombre-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/short-basquet-hombre-frente-960.webp",
+          "alt": "Frente del short negro de básquet de hombre",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/short-basquet-hombre-frente-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/short-basquet-hombre-frente-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/short-basquet-hombre-costado-960.webp",
+          "alt": "Vista de costado del short negro de básquet de hombre",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/short-basquet-hombre-costado-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/short-basquet-hombre-costado-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/short-basquet-hombre-dorso-960.webp",
+          "alt": "Espalda del short negro de básquet de hombre",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/short-basquet-hombre-dorso-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/short-basquet-hombre-dorso-960.webp",
+              "width": 960
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-fitness-microfibra-elastizada-hombre",
+      "slug": "short-fitness-microfibra-elastizada-hombre",
+      "name": "SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE",
+      "categoryIds": [
+        "rugby",
+        "hockey-femenino",
+        "hockey-masculino",
+        "futbol",
+        "basquet",
+        "running",
+        "training"
+      ],
+      "image": {
+        "src": "images/productos/short-fitness-microfibra-elastizada-hombre-frente-960.webp",
+        "alt": "Frente del short gris de fitness de microfibra",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/short-fitness-microfibra-elastizada-hombre-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/short-fitness-microfibra-elastizada-hombre-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/productos/short-fitness-microfibra-elastizada-hombre-frente-960.webp",
+          "alt": "Frente del short gris de fitness de microfibra",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/short-fitness-microfibra-elastizada-hombre-frente-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/short-fitness-microfibra-elastizada-hombre-frente-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/short-fitness-microfibra-elastizada-hombre-costado-960.webp",
+          "alt": "Vista de costado del short gris de fitness de microfibra",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/short-fitness-microfibra-elastizada-hombre-costado-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/short-fitness-microfibra-elastizada-hombre-costado-960.webp",
+              "width": 960
+            }
+          ]
+        },
+        {
+          "src": "images/productos/short-fitness-microfibra-elastizada-hombre-dorso-960.webp",
+          "alt": "Espalda del short gris de fitness de microfibra",
+          "width": 960,
+          "height": 1286,
+          "variants": [
+            {
+              "src": "images/productos/short-fitness-microfibra-elastizada-hombre-dorso-480.webp",
+              "width": 480
+            },
+            {
+              "src": "images/productos/short-fitness-microfibra-elastizada-hombre-dorso-960.webp",
               "width": 960
             }
           ]

@@ -92,3 +92,19 @@
     grid-auto-columns: calc((100% - 24px) / 2);
   }
 }
+
+@media (min-width: 1024px) {
+  .pagina-categoria .tira-portadas {
+    scrollbar-width: thin;
+  }
+
+  .pagina-categoria .tira-portadas::-webkit-scrollbar {
+    display: block;
+    height: 8px;
+  }
+
+  .pagina-categoria .tira-portadas::-webkit-scrollbar-thumb {
+    background: #777;
+    border-radius: 8px;
+  }
+}
