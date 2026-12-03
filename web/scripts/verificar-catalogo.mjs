@@ -75,7 +75,10 @@ for (const id of ['camiseta-basquet-basic', 'camiseta-basquet-phoenix', 'short-b
   assert(basquet.some(producto => producto.id === id), `Falta ${id} en Básquet`);
 }
 assert.deepEqual(buscar('remera-corte-running-dry-fit-hombre').categoryIds, ['running']);
-assert.deepEqual(buscar('chomba-corte-puma').categoryIds, ['hockey-femenino', 'institutions']);
+assert.deepEqual(buscar('chomba-corte-puma').categoryIds, ['hockey-femenino', 'hockey-masculino', 'institutions']);
+for (const id of ['hockey-femenino', 'hockey-masculino', 'institutions']) {
+  assert.equal(obtenerProductosColeccion(productos, categorias, id).filter(p => p.id === 'chomba-corte-puma').length, 1);
+}
 for (const id of ['pantorrilleras', 'remera-corte-dry-fit', 'short-fitness-microfibra-elastizada-hombre']) {
   assert(deportes.childIds.every(deporte => buscar(id).categoryIds.includes(deporte)));
 }
