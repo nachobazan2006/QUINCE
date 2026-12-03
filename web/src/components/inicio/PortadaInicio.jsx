@@ -11,6 +11,7 @@ export default function PortadaInicio({ categorias, etiqueta = 'Colecciones', pr
   const tira = useRef(null);
   const id = useId();
   const carrusel = useCarruselEscritorio(tira, carruselEscritorio, categorias.length);
+  const etiquetaRotacion = carrusel.automatico ? 'Pausar carrusel' : 'Reanudar carrusel';
 
   useEffect(() => {
     const elemento = tira.current;
@@ -51,8 +52,12 @@ export default function PortadaInicio({ categorias, etiqueta = 'Colecciones', pr
       if (!event.currentTarget.contains(event.relatedTarget)) carrusel.setConFoco(false);
     } : undefined}>
     {carrusel.activo && <button type="button" className="boton-automatico-carrusel" aria-controls={id}
-      aria-pressed={carrusel.automatico} onClick={carrusel.alternarAutomatico}>
-      Automático<span aria-hidden="true">: {carrusel.automatico ? 'sí' : 'no'}</span>
+      aria-label={etiquetaRotacion} title={etiquetaRotacion} onClick={carrusel.alternarAutomatico}>
+      <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24">
+        {carrusel.automatico
+          ? <path d="M9 5v14m6-14v14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+          : <path d="M9 5.8a.8.8 0 0 0-1.2.7v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4Z" fill="currentColor" />}
+      </svg>
     </button>}
     <div className="tira-portadas" ref={tira} id={id} tabIndex={0} aria-label={etiqueta}
       onPointerEnter={carrusel.activo ? event => { if (event.pointerType === 'mouse') carrusel.setConMouse(true); } : undefined}
