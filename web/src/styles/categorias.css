@@ -110,6 +110,12 @@
 }
 
 @media (min-width: 1024px) {
+  .portada-carrusel-escritorio {
+    --alto-fila-indicadores: 44px;
+    --alto-fila-rotacion: 44px;
+    padding-bottom: var(--alto-fila-rotacion);
+  }
+
   .pagina-categoria .portada-carrusel-escritorio .tira-portadas {
     scrollbar-width: none;
   }
@@ -122,7 +128,7 @@
   .flecha-carrusel-escritorio {
     position: absolute;
     z-index: 2;
-    top: calc((100% - 44px) / 2);
+    top: calc((100% - var(--alto-fila-indicadores) - var(--alto-fila-rotacion)) / 2);
     transform: translateY(-50%);
     display: grid;
     place-items: center;
@@ -143,7 +149,7 @@
   .flecha-carrusel-escritorio:disabled { opacity: .45; cursor: default; box-shadow: none; }
 
   .indicadores-carrusel-escritorio {
-    height: 44px;
+    height: var(--alto-fila-indicadores);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -172,7 +178,8 @@
   .boton-automatico-carrusel {
     position: absolute;
     bottom: 2px;
-    left: calc(50% + 52px);
+    left: 50%;
+    transform: translateX(-50%);
     z-index: 2;
     display: grid;
     place-items: center;
