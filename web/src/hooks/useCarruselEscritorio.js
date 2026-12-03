@@ -8,6 +8,7 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
   const [puntos, setPuntos] = useState([]);
   const [indice, setIndice] = useState(0);
   const [reducido, setReducido] = useState(true);
+  const [preferenciaAutomatica, setPreferenciaAutomatica] = useState(null);
   const [visible, setVisible] = useState(false);
   const [pestanaVisible, setPestanaVisible] = useState(false);
   const [conMouse, setConMouse] = useState(false);
@@ -16,6 +17,7 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
   const sentido = useRef(1);
   const total = puntos.length;
   const activo = habilitado && total > 1;
+  const automatico = preferenciaAutomatica ?? !reducido;
 
   useEffect(() => {
     const elemento = tira.current;
@@ -80,15 +82,21 @@ export default function useCarruselEscritorio(tira, habilitado, cantidad) {
   };
   const interrumpirDesplazamiento = () => { destino.current = null; };
 
+  const alternarAutomatico = () => {
+    setPreferenciaAutomatica(!automatico);
+    if (!automatico) setConFoco(false);
+  };
+
   useEffect(() => {
-    if (!activo || reducido || !visible || !pestanaVisible || conMouse || conFoco) return;
+    if (!activo || !automatico || !visible || !pestanaVisible || conMouse || conFoco) return;
     const reloj = window.setTimeout(() => {
       if (indice === 0) sentido.current = 1;
       else if (indice === total - 1) sentido.current = -1;
       irA(indice + sentido.current);
     }, INTERVALO_MS);
     return () => window.clearTimeout(reloj);
-  }, [activo, reducido, visible, pestanaVisible, conMouse, conFoco, indice, total, irA]);
+  }, [activo, automatico, visible, pestanaVisible, conMouse, conFoco, indice, total, irA]);
 
-  return { activo, indice, total, mover, irA, sincronizar, interrumpirDesplazamiento, setConMouse, setConFoco };
+  return { activo, automatico, alternarAutomatico, indice, total, mover, irA, sincronizar,
+    interrumpirDesplazamiento, setConMouse, setConFoco };
 }

@@ -50,6 +50,10 @@ export default function PortadaInicio({ categorias, etiqueta = 'Colecciones', pr
     onBlur={carrusel.activo ? event => {
       if (!event.currentTarget.contains(event.relatedTarget)) carrusel.setConFoco(false);
     } : undefined}>
+    {carrusel.activo && <button type="button" className="boton-automatico-carrusel" aria-controls={id}
+      aria-pressed={carrusel.automatico} onClick={carrusel.alternarAutomatico}>
+      Automático<span aria-hidden="true">: {carrusel.automatico ? 'sí' : 'no'}</span>
+    </button>}
     <div className="tira-portadas" ref={tira} id={id} tabIndex={0} aria-label={etiqueta}
       onPointerEnter={carrusel.activo ? event => { if (event.pointerType === 'mouse') carrusel.setConMouse(true); } : undefined}
       onPointerLeave={carrusel.activo ? () => carrusel.setConMouse(false) : undefined}
