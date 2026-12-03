@@ -19,3 +19,11 @@ modelo femenina. Se usan en las tarjetas y en la galería al abrir desde esa
 colección. La ficha no se duplica: conserva el enlace base y las fotos originales
 fuera de Hockey femenino. La asignación de fotos a las dos Dry-Fit sigue pendiente
 de confirmación editorial.
+
+## Galería Dry-Fit Running Hombre
+
+Se conserva como portada la foto frontal gris del material original. La segunda
+imagen es una recreación lateral en tres cuartos aprobada para la galería, no una
+foto original. No se agregó una vista de espalda porque no hay referencia.
+Sigue pendiente la confirmación comercial de cuál de las dos Dry-Fit corresponde
+a cada prenda (gris y verde/negro).

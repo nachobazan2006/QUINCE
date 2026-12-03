@@ -81,7 +81,11 @@ for (const id of ['camiseta-basquet-basic', 'camiseta-basquet-phoenix', 'short-b
   'buzo-medio-cierre', 'termica-hombre', 'medias-largas', 'chupin-new-line-hombre']) {
   assert(basquet.some(producto => producto.id === id), `Falta ${id} en Básquet`);
 }
-assert.deepEqual(buscar('remera-corte-running-dry-fit-hombre').categoryIds, ['running']);
+const remeraRunningDryFit = buscar('remera-corte-running-dry-fit-hombre');
+assert.deepEqual(remeraRunningDryFit.categoryIds, ['running']);
+assert.equal(remeraRunningDryFit.gallery.length, 2);
+assert.deepEqual(remeraRunningDryFit.gallery[0], remeraRunningDryFit.image);
+assert.equal(remeraRunningDryFit.gallery[1].src, 'images/productos/remera-corte-running-dry-fit-hombre-lateral-650.jpg');
 assert.deepEqual(buscar('chomba-corte-puma').categoryIds, ['hockey-femenino', 'hockey-masculino', 'institutions']);
 for (const id of ['hockey-femenino', 'hockey-masculino', 'institutions']) {
   assert.equal(obtenerProductosColeccion(productos, categorias, id).filter(p => p.id === 'chomba-corte-puma').length, 1);
