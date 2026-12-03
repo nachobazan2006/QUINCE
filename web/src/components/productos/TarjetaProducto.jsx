@@ -1,20 +1,24 @@
 import { useState } from 'react';
 import { Link } from 'react-router';
 import ImagenAdaptable from '../common/ImagenAdaptable.jsx';
+import { obtenerFotosColeccion } from '../../services/catalogo.js';
 import '../../styles/productos.css';
 
-export default function TarjetaProducto({ producto, categoria, nivelTitulo = 3, prioritaria = false,
+export default function TarjetaProducto({ producto, categoria, coleccionId, nivelTitulo = 3, prioritaria = false,
   sizes = '(min-width: 1024px) 25vw, 50vw', className = '' }) {
   const Titulo = nivelTitulo === 2 ? 'h2' : 'h3';
   const [imagenFallida, cambiarImagenFallida] = useState(false);
+  const fotos = obtenerFotosColeccion(producto, coleccionId);
+  const foto = fotos?.image ?? producto.image;
+  const coleccion = fotos ? `?coleccion=${encodeURIComponent(coleccionId)}` : '';
   const contenido = <>
-    {producto.image && !imagenFallida ? <ImagenAdaptable imagen={producto.image} prioritaria={prioritaria} sizes={sizes}
+    {foto && !imagenFallida ? <ImagenAdaptable imagen={foto} prioritaria={prioritaria} sizes={sizes}
       onError={() => cambiarImagenFallida(true)} />
       : <p className="imagen-producto-pendiente">Imagen no disponible</p>}
     <Titulo title={producto.name}>{producto.name}</Titulo>
     <p>{categoria?.name}</p>
   </>;
   return <article className={`tarjeta-producto ${className}`} data-producto={producto.id}>
-    {producto.slug ? <Link to={`/productos/${encodeURIComponent(producto.slug)}`}>{contenido}</Link> : contenido}
+    {producto.slug ? <Link to={`/productos/${encodeURIComponent(producto.slug)}${coleccion}`}>{contenido}</Link> : contenido}
   </article>;
 }

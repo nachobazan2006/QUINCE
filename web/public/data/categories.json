@@ -31,7 +31,9 @@
         "rugby",
         "hockey-femenino",
         "hockey-masculino",
-        "futbol"
+        "futbol",
+        "basquet",
+        "running"
       ],
       "featuredSectionId": "destacados"
     },
@@ -240,6 +242,80 @@
       "designStatus": "pending",
       "pendingMessage": "Listado de esta disciplina pendiente de implementación.",
       "view": "collection"
+    },
+    {
+      "id": "basquet",
+      "slug": "basquet",
+      "name": "Básquet",
+      "parentId": "sports",
+      "image": {
+        "src": "images/productos/camiseta-basquet-basic-frente-960.webp",
+        "alt": "Frente de camiseta roja y blanca de básquet Basic",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/camiseta-basquet-basic-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/camiseta-basquet-basic-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "action": {
+        "label": "Ver colección",
+        "href": "/deportes/basquet"
+      },
+      "view": "collection",
+      "designStatus": "ready",
+      "coverContrast": true,
+      "sportsBannerImage": {
+        "src": "images/categorias/basquet-636.webp",
+        "alt": "Jugador de básquet de Instituto con camiseta roja y blanca y pelota",
+        "width": 636,
+        "height": 1028,
+        "variants": [
+          {
+            "src": "images/categorias/basquet-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/categorias/basquet-636.webp",
+            "width": 636
+          }
+        ]
+      }
+    },
+    {
+      "id": "running",
+      "slug": "running",
+      "name": "Running",
+      "parentId": "sports",
+      "image": {
+        "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-960.webp",
+        "alt": "Frente de remera gris Running Dry-Fit de hombre",
+        "width": 960,
+        "height": 1286,
+        "variants": [
+          {
+            "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/productos/remera-corte-running-dry-fit-hombre-frente-960.webp",
+            "width": 960
+          }
+        ]
+      },
+      "action": {
+        "label": "Ver colección",
+        "href": "/deportes/running"
+      },
+      "view": "collection",
+      "designStatus": "ready",
+      "coverContrast": true
     }
   ]
 }

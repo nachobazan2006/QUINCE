@@ -1,12 +1,12 @@
 import { useState } from 'react';
-import { Link, useParams } from 'react-router';
+import { Link, useParams, useSearchParams } from 'react-router';
 import useProductos from '../hooks/useProductos.js';
 import useData from '../hooks/useData.js';
 import DataState from '../components/common/DataState.jsx';
 import GaleriaProducto from '../components/productos/GaleriaProducto.jsx';
 import InformacionProducto from '../components/productos/InformacionProducto.jsx';
 import ProductosRelacionados from '../components/productos/ProductosRelacionados.jsx';
-import { obtenerImagenesDetalle, obtenerProductosRelacionados } from '../services/catalogo.js';
+import { obtenerFotosColeccion, obtenerImagenesDetalle, obtenerProductosRelacionados } from '../services/catalogo.js';
 import '../styles/detalle-producto.css';
 
 function ContenidoDetalleProducto({ producto, categoria, relacionados, categorias }) {
@@ -35,6 +35,7 @@ function ContenidoDetalleProducto({ producto, categoria, relacionados, categoria
 
 export default function PaginaDetalleProducto() {
   const { slug } = useParams();
+  const [parametros] = useSearchParams();
   const productos = useProductos();
   const categorias = useData('categories');
   return <div className="pagina-detalle-producto">
@@ -46,9 +47,13 @@ export default function PaginaDetalleProducto() {
         <p>No encontramos una prenda con esa dirección.</p>
         <Link to="/deportes">Volver a Deportes</Link>
       </>;
-      const categoria = colecciones.categories.find(item => item.id === producto.categoryIds[0]);
+      const coleccion = parametros.get('coleccion');
+      const fotosColeccion = obtenerFotosColeccion(producto, coleccion);
+      const productoVisible = fotosColeccion ? { ...producto, ...fotosColeccion } : producto;
+      const categoria = colecciones.categories.find(item => item.id ===
+        (fotosColeccion ? coleccion : producto.categoryIds[0]));
       const relacionados = obtenerProductosRelacionados(producto, datos.products);
-      return <ContenidoDetalleProducto key={producto.id} producto={producto} categoria={categoria}
+      return <ContenidoDetalleProducto key={`${producto.id}-${fotosColeccion ? coleccion : "original"}`} producto={productoVisible} categoria={categoria}
         relacionados={relacionados} categorias={colecciones.categories} />;
     }}</DataState>}</DataState>
   </div>;
