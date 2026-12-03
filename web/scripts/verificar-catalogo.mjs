@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
-import { obtenerProductosColeccion } from '../src/services/catalogo.js';
+import { obtenerFotosColeccion, obtenerImagenesDetalle, obtenerProductosColeccion } from '../src/services/catalogo.js';
 
 const web = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const leer = async nombre => JSON.parse(await fs.readFile(path.join(web, `public/data/${nombre}.json`), 'utf8'));
@@ -30,7 +30,14 @@ for (const producto of productos) {
   }
   assert(Array.isArray(producto.gallery));
   ids.add(producto.id); slugs.add(producto.slug); imagenes.set(producto.image.src, producto.id);
-  for (const imagen of [producto.image, ...producto.gallery]) {
+  const fotosColeccion = Object.entries(producto.collectionPhotos ?? {});
+  for (const [id, fotos] of fotosColeccion) {
+    assert(producto.categoryIds.includes(id));
+    assert(fotos.gallery.length);
+    assert.deepEqual(fotos.image, fotos.gallery[0]);
+  }
+  for (const imagen of [producto.image, ...producto.gallery,
+    ...fotosColeccion.flatMap(([, fotos]) => [fotos.image, ...fotos.gallery])]) {
     assert(imagen.src.startsWith('images/') && !imagen.src.includes('..'));
     await fs.access(path.join(web, 'public', imagen.src));
     for (const variante of imagen.variants ?? []) {
@@ -81,6 +88,16 @@ for (const id of ['hockey-femenino', 'hockey-masculino', 'institutions']) {
 }
 for (const id of ['pantorrilleras', 'remera-corte-dry-fit', 'short-fitness-microfibra-elastizada-hombre']) {
   assert(deportes.childIds.every(deporte => buscar(id).categoryIds.includes(deporte)));
+}
+const camperaHockey = buscar('camperon');
+for (const producto of [camperaHockey, buscar('chomba-corte-puma'), buscar('remera-corte-dry-fit')]) {
+  const fotos = obtenerFotosColeccion(producto, 'hockey-femenino');
+  assert(fotos, `Faltan fotos de Hockey femenino para ${producto.id}`);
+  assert.notEqual(fotos.image.src, producto.image.src);
+  assert.equal(obtenerImagenesDetalle({ ...producto, ...fotos })[0].src, fotos.image.src);
+  assert.equal(obtenerFotosColeccion(producto, 'hockey-masculino'), null);
+  assert.equal(obtenerFotosColeccion(producto, 'institutions'), null);
+  assert.equal(obtenerFotosColeccion(producto), null);
 }
 const [camperaRugby, camperaTraining] = camperasConFotoCompartida.map(buscar);
 assert.deepEqual(camperaRugby.image, camperaTraining.image);

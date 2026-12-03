@@ -21,6 +21,12 @@ export function obtenerCategoriaPrincipal(producto, categorias) {
   return categoria;
 }
 
+export function obtenerFotosColeccion(producto, categoriaId) {
+  if (!categoriaId || !producto.categoryIds.includes(categoriaId)
+    || !Object.hasOwn(producto.collectionPhotos ?? {}, categoriaId)) return null;
+  return producto.collectionPhotos[categoriaId];
+}
+
 export function obtenerImagenesDetalle(producto) {
   // la galería verificada tiene su propia toma principal; image queda como respaldo
   const imagenes = producto.gallery.length ? producto.gallery : [producto.image];

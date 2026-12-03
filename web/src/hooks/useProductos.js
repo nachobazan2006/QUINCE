@@ -7,12 +7,20 @@ function esImagenValida(imagen) {
       && imagen.variants.every(variante => typeof variante?.src === 'string' && variante.width > 0)));
 }
 
+function sonFotosDeColeccionValidas(producto) {
+  const fotos = producto.collectionPhotos;
+  return fotos === undefined || (fotos && typeof fotos === 'object' && !Array.isArray(fotos)
+    && Object.entries(fotos).every(([id, datos]) => producto.categoryIds.includes(id)
+      && esImagenValida(datos?.image) && Array.isArray(datos?.gallery)
+      && datos.gallery.length > 0 && datos.gallery.every(esImagenValida)));
+}
+
 function esProductoValido(producto) {
   return producto && typeof producto.id === 'string' && typeof producto.name === 'string'
     && typeof producto.slug === 'string' && Array.isArray(producto.categoryIds)
     && producto.categoryIds.every(id => typeof id === 'string') && Array.isArray(producto.gallery)
     && (producto.image === null || esImagenValida(producto.image))
-    && producto.gallery.every(esImagenValida)
+    && producto.gallery.every(esImagenValida) && sonFotosDeColeccionValidas(producto)
     && (producto.description === undefined || typeof producto.description === 'string')
     && (producto.characteristics === undefined || (Array.isArray(producto.characteristics)
       && producto.characteristics.every(texto => typeof texto === 'string')))

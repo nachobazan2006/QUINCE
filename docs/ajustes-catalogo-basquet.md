@@ -9,3 +9,13 @@ Las prendas se muestran en varias colecciones agregando IDs a `categoryIds`; no 
 - «Pantalón Fitness», «Buzo Medio Cierre Essencial» y «Campera Canguro Air» se cruzaron con las fichas existentes Chupín Fitness, Buzo Medio Cierre y Buzo Canguro Ranglan Air, respectivamente. No se cambiaron sus nombres ni slugs. Confirmar esa equivalencia si se trata de otros modelos.
 - No hay una ficha ni una foto identificada de **Medias Media Caña** en el repo. No se reutilizaron fotos de Medias Largas para simular una segunda prenda.
 - El Short Fitness Microfibra usa tres tomas del modelo gris. La foto verde/amarilla se dejó fuera de esa galería porque no hay confirmación de que corresponda al mismo producto.
+
+## Fotos de Hockey femenino
+
+Hockey femenino y el Camperón ya estaban en el catálogo anterior. Las nuevas
+tomas del Camperón, la Chomba Corte Puma y la Remera C/Corte Dry-Fit se generaron
+a partir de las fotos existentes para mostrar las mismas prendas sobre una
+modelo femenina. Se usan en las tarjetas y en la galería al abrir desde esa
+colección. La ficha no se duplica: conserva el enlace base y las fotos originales
+fuera de Hockey femenino. La asignación de fotos a las dos Dry-Fit sigue pendiente
+de confirmación editorial.

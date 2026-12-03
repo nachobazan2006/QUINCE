@@ -5484,7 +5484,77 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "hockey-femenino": {
+          "image": {
+            "src": "images/productos/camperon-hockey-femenino-frente-960.webp",
+            "alt": "Frente de camperón negro sobre modelo femenina",
+            "width": 960,
+            "height": 1287,
+            "variants": [
+              {
+                "src": "images/productos/camperon-hockey-femenino-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/camperon-hockey-femenino-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/camperon-hockey-femenino-frente-960.webp",
+              "alt": "Frente de camperón negro sobre modelo femenina",
+              "width": 960,
+              "height": 1287,
+              "variants": [
+                {
+                  "src": "images/productos/camperon-hockey-femenino-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/camperon-hockey-femenino-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/camperon-hockey-femenino-dorso-960.webp",
+              "alt": "Espalda de camperón negro sobre modelo femenina",
+              "width": 960,
+              "height": 1287,
+              "variants": [
+                {
+                  "src": "images/productos/camperon-hockey-femenino-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/camperon-hockey-femenino-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/sin-escudos-camperon-3-960.webp",
+              "alt": "CAMPERON, detalle del frente",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/sin-escudos-camperon-3-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/sin-escudos-camperon-3-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "camiseta-basquet-basic",
@@ -5724,7 +5794,77 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "hockey-femenino": {
+          "image": {
+            "src": "images/productos/chomba-corte-puma-hockey-femenino-frente-960.webp",
+            "alt": "Frente de chomba blanca corte puma sobre modelo femenina",
+            "width": 960,
+            "height": 1287,
+            "variants": [
+              {
+                "src": "images/productos/chomba-corte-puma-hockey-femenino-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/chomba-corte-puma-hockey-femenino-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/chomba-corte-puma-hockey-femenino-frente-960.webp",
+              "alt": "Frente de chomba blanca corte puma sobre modelo femenina",
+              "width": 960,
+              "height": 1287,
+              "variants": [
+                {
+                  "src": "images/productos/chomba-corte-puma-hockey-femenino-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/chomba-corte-puma-hockey-femenino-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/chomba-corte-puma-hockey-femenino-dorso-960.webp",
+              "alt": "Espalda de chomba blanca corte puma sobre modelo femenina",
+              "width": 960,
+              "height": 1287,
+              "variants": [
+                {
+                  "src": "images/productos/chomba-corte-puma-hockey-femenino-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/chomba-corte-puma-hockey-femenino-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/chomba-corte-puma-detalle-960.webp",
+              "alt": "Detalle de cuello y bordados de la chomba Puma",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/chomba-corte-puma-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/chomba-corte-puma-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "pantorrilleras",
@@ -5884,7 +6024,77 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "hockey-femenino": {
+          "image": {
+            "src": "images/productos/remera-corte-dry-fit-hockey-femenino-frente-960.webp",
+            "alt": "Frente de remera dry-fit verde y negra sobre modelo femenina",
+            "width": 960,
+            "height": 1287,
+            "variants": [
+              {
+                "src": "images/productos/remera-corte-dry-fit-hockey-femenino-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/remera-corte-dry-fit-hockey-femenino-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/remera-corte-dry-fit-hockey-femenino-frente-960.webp",
+              "alt": "Frente de remera dry-fit verde y negra sobre modelo femenina",
+              "width": 960,
+              "height": 1287,
+              "variants": [
+                {
+                  "src": "images/productos/remera-corte-dry-fit-hockey-femenino-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/remera-corte-dry-fit-hockey-femenino-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/remera-corte-dry-fit-hockey-femenino-dorso-960.webp",
+              "alt": "Espalda de remera dry-fit verde y negra sobre modelo femenina",
+              "width": 960,
+              "height": 1287,
+              "variants": [
+                {
+                  "src": "images/productos/remera-corte-dry-fit-hockey-femenino-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/remera-corte-dry-fit-hockey-femenino-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/remera-corte-dry-fit-sin-modelo-960.webp",
+              "alt": "Remera Dry-Fit verde y negra sin modelo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/remera-corte-dry-fit-sin-modelo-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/remera-corte-dry-fit-sin-modelo-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "remera-corte-running-dry-fit-hombre",
