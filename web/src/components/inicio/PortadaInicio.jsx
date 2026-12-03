@@ -46,13 +46,13 @@ export default function PortadaInicio({ categorias, etiqueta = 'Colecciones', pr
   }
   return <section className={`portada-inicio${carrusel.activo ? ' portada-carrusel-escritorio' : ''}`}
     aria-label={etiqueta}
-    onPointerEnter={carrusel.activo ? event => { if (event.pointerType === 'mouse') carrusel.setConMouse(true); } : undefined}
-    onPointerLeave={carrusel.activo ? () => carrusel.setConMouse(false) : undefined}
     onFocus={carrusel.activo ? event => carrusel.setConFoco(event.target.matches(':focus-visible')) : undefined}
     onBlur={carrusel.activo ? event => {
       if (!event.currentTarget.contains(event.relatedTarget)) carrusel.setConFoco(false);
     } : undefined}>
     <div className="tira-portadas" ref={tira} id={id} tabIndex={0} aria-label={etiqueta}
+      onPointerEnter={carrusel.activo ? event => { if (event.pointerType === 'mouse') carrusel.setConMouse(true); } : undefined}
+      onPointerLeave={carrusel.activo ? () => carrusel.setConMouse(false) : undefined}
       onPointerDown={carrusel.activo ? carrusel.interrumpirDesplazamiento : undefined}
       onWheel={carrusel.activo ? event => {
         if (event.deltaX !== 0 || event.shiftKey) carrusel.interrumpirDesplazamiento();
