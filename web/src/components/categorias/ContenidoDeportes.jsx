@@ -11,7 +11,7 @@ export default function ContenidoDeportes({ categoria, categorias }) {
     .filter(Boolean).map(disciplina => disciplina.sportsBannerImage
       ? { ...disciplina, image: disciplina.sportsBannerImage } : disciplina);
   return <>
-    <PortadaInicio categorias={disciplinas} etiqueta={categoria.name} principal indicadoresEnTodas />
+    <PortadaInicio categorias={disciplinas} etiqueta={categoria.name} principal indicadoresEnTodas carruselEscritorio />
     <DataState state={inicio}>{datos => {
       const destacados = datos.sections.find(seccion => seccion.id === categoria.featuredSectionId);
       return destacados ? <DataState state={productos}>{prendas => (
