@@ -10,6 +10,10 @@
   min-height: 44px;
   margin: 20px 0 16px;
   color: inherit;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
   text-decoration: none;
   text-transform: uppercase;
   font: 400 22px/1.2 Impact, 'Arial Narrow', Arial, sans-serif;
@@ -17,6 +21,11 @@
 
 .volver-detalle > span {
   font: 28px/1 Arial, sans-serif;
+}
+
+.volver-detalle:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 3px;
 }
 
 .detalle-producto {

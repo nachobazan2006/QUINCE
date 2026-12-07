@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation } from 'react-router';
 import ImagenAdaptable from '../common/ImagenAdaptable.jsx';
 import { obtenerFotosColeccion } from '../../services/catalogo.js';
 import '../../styles/productos.css';
@@ -7,6 +7,7 @@ import '../../styles/productos.css';
 export default function TarjetaProducto({ producto, categoria, coleccionId, nivelTitulo = 3, prioritaria = false,
   sizes = '(min-width: 1024px) 25vw, 50vw', className = '' }) {
   const Titulo = nivelTitulo === 2 ? 'h2' : 'h3';
+  const ubicacion = useLocation();
   const [imagenFallida, cambiarImagenFallida] = useState(false);
   const fotos = obtenerFotosColeccion(producto, coleccionId);
   const foto = fotos?.image ?? producto.image;
@@ -19,6 +20,7 @@ export default function TarjetaProducto({ producto, categoria, coleccionId, nive
     <p>{categoria?.name}</p>
   </>;
   return <article className={`tarjeta-producto ${className}`} data-producto={producto.id}>
-    {producto.slug ? <Link to={`/productos/${encodeURIComponent(producto.slug)}${coleccion}`}>{contenido}</Link> : contenido}
+    {producto.slug ? <Link to={`/productos/${encodeURIComponent(producto.slug)}${coleccion}`}
+      state={{ desdeListado: `${ubicacion.pathname}${ubicacion.search}${ubicacion.hash}` }}>{contenido}</Link> : contenido}
   </article>;
 }

@@ -9,7 +9,8 @@ export default function PiePagina({ datos }) {
       {datos.grupos.map(grupo => <section key={grupo.id} aria-labelledby={`pie-${grupo.id}`}>
         <h2 id={`pie-${grupo.id}`}>{grupo.label}</h2>
         <ul>{grupo.items.map(item => <li key={item.id}>
-          {item.href ? <Link to={item.href}>{item.label}</Link> : <span className="enlace-pendiente"
+          {/^(https?:)?\/\//i.test(item.href) ? <a href={item.href} target="_blank"
+            rel="noopener noreferrer">{item.label}</a> : item.href ? <Link to={item.href}>{item.label}</Link> : <span className="enlace-pendiente"
             aria-disabled="true">{item.label}</span>}
         </li>)}</ul>
       </section>)}

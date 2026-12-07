@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, useParams, useSearchParams } from 'react-router';
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router';
 import useProductos from '../hooks/useProductos.js';
 import useData from '../hooks/useData.js';
 import DataState from '../components/common/DataState.jsx';
@@ -10,6 +10,8 @@ import { obtenerFotosColeccion, obtenerImagenesDetalle, obtenerProductosRelacion
 import '../styles/detalle-producto.css';
 
 function ContenidoDetalleProducto({ producto, categoria, relacionados, categorias }) {
+  const ubicacion = useLocation();
+  const navegar = useNavigate();
   const variantes = Array.isArray(producto.colorVariants) ? producto.colorVariants : [];
   const [idVarianteActiva, cambiarVarianteActiva] = useState(variantes[0]?.id);
   const varianteActiva = variantes.find(variante => variante.id === idVarianteActiva) ?? variantes[0];
@@ -19,14 +21,15 @@ function ContenidoDetalleProducto({ producto, categoria, relacionados, categoria
   const productoConGaleriaActiva = { ...producto, gallery: galeria };
 
   return <>
-    <Link className="volver-detalle" to={categoria?.action?.href || '/deportes'}>
+    <button className="volver-detalle" type="button" onClick={() => navegar(
+      ubicacion.state?.desdeListado ? -1 : (categoria?.action?.href || '/deportes'))}>
       <span aria-hidden="true">←</span> Volver
-    </Link>
+    </button>
     <article className="detalle-producto">
       <GaleriaProducto key={`${producto.id}-${varianteActiva?.id ?? 'original'}`}
         imagenes={obtenerImagenesDetalle(productoConGaleriaActiva)} nombre={producto.name}
         normalizarEncuadre={variantes.length > 1} />
-      <InformacionProducto producto={producto} categoria={categoria} variantes={variantes}
+      <InformacionProducto producto={producto} categorias={categorias} variantes={variantes}
         varianteActiva={varianteActiva} alSeleccionarVariante={cambiarVarianteActiva} />
     </article>
     <ProductosRelacionados productos={relacionados} categorias={categorias} />

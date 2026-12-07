@@ -2106,8 +2106,7 @@
       "slug": "buzo-canguro-RANGLAN-air",
       "name": "BUZO CANGURO RANGLAN AIR",
       "categoryIds": [
-        "urban",
-        "basquet"
+        "urban"
       ],
       "image": {
         "src": "images/productos/catalogo-fd886e063689bb5bb452ee75-960.webp",
@@ -5184,7 +5183,8 @@
         "training",
         "rugby",
         "hockey-masculino",
-        "urban"
+        "urban",
+        "futbol"
       ],
       "image": {
         "src": "images/productos/catalogo-731e964261cf7fc01cc57483-960.webp",
@@ -5726,8 +5726,7 @@
       "name": "CHOMBA C/CORTE PUMA",
       "categoryIds": [
         "hockey-femenino",
-        "hockey-masculino",
-        "institutions"
+        "hockey-masculino"
       ],
       "image": {
         "src": "images/productos/chomba-corte-puma-frente-960.webp",
@@ -6224,10 +6223,8 @@
       "name": "SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE",
       "categoryIds": [
         "rugby",
-        "hockey-femenino",
         "hockey-masculino",
         "futbol",
-        "basquet",
         "running",
         "training"
       ],
