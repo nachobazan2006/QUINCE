@@ -1057,7 +1057,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "camiseta-de-hockey-dama-olimpic",
@@ -1765,7 +1766,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "chupin-urban-mujer",
@@ -2428,7 +2430,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "bermuda-heat-rustica",
@@ -2797,7 +2800,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "buzo-canguro-basic",
@@ -3609,7 +3613,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "chupin-fitness",
@@ -3929,7 +3934,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "jogging-basic",
@@ -4336,7 +4342,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "musculosa-sublimada-hombre",
@@ -4843,7 +4850,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "remera-c-corte-raglan-dry-fit",
@@ -4921,7 +4929,8 @@
             }
           ]
         }
-      ]
+      ],
+      "defaultCollectionId": "training"
     },
     {
       "id": "remera-c-corte-jersey-hombre",
@@ -5190,7 +5199,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "remera-oslo",
@@ -5626,7 +5636,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "short-c-corte-wave",
@@ -5992,7 +6003,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "buzo-canguro-c-corte-new-line",
@@ -6335,7 +6347,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "buzo-medio-cierre",
@@ -6704,7 +6717,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "camiseta-futbol-box",
@@ -7136,7 +7150,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "campera-canguro-c-corte-RANGLAN-rugby",
@@ -7405,7 +7420,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "hockey-masculino"
     },
     {
       "id": "campera-canguro-c-corte-RANGLAN-training",
@@ -7733,7 +7749,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "chomba-basica-jersey",
@@ -8002,7 +8019,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "chomba-c-corte-cut",
@@ -8287,7 +8305,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "chomba-c-corte-partex",
@@ -8737,7 +8756,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "musculosa-sublimada-mujer",
@@ -9027,7 +9047,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "remera-con-corte-running-hombre",
@@ -9321,7 +9342,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     },
     {
       "id": "camperon",
@@ -9845,7 +9867,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "hockey-masculino"
     },
     {
       "id": "pantorrilleras",
@@ -10549,7 +10572,8 @@
             }
           ]
         }
-      }
+      },
+      "defaultCollectionId": "rugby"
     }
   ]
 }

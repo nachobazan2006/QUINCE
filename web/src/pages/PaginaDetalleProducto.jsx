@@ -50,14 +50,15 @@ export default function PaginaDetalleProducto() {
         <p>No encontramos una prenda con esa dirección.</p>
         <Link to="/deportes">Volver a Deportes</Link>
       </>;
-      const coleccion = parametros.get('coleccion');
+      const coleccion = parametros.get('coleccion') ?? producto.defaultCollectionId;
       const fotosColeccion = obtenerFotosColeccion(producto, coleccion);
       const productoVisible = fotosColeccion ? { ...producto, ...fotosColeccion } : producto;
-      const categoria = colecciones.categories.find(item => item.id ===
-        (fotosColeccion ? coleccion : producto.categoryIds[0]));
+      const categoriaContextual = producto.categoryIds.includes(coleccion)
+        ? colecciones.categories.find(item => item.id === coleccion) : null;
+      const categoria = categoriaContextual ?? colecciones.categories.find(item => item.id === producto.categoryIds[0]);
       const relacionados = obtenerProductosRelacionados(producto, datos.products);
       return <ContenidoDetalleProducto key={`${producto.id}-${fotosColeccion ? coleccion : "original"}`} producto={productoVisible} categoria={categoria}
-        categoriaContextual={fotosColeccion ? categoria : null}
+        categoriaContextual={categoriaContextual}
         relacionados={relacionados} categorias={colecciones.categories} />;
     }}</DataState>}</DataState>
   </div>;

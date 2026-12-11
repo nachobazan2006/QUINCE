@@ -18,7 +18,9 @@ export default function ProductosDestacados({ datos, categorias, productos, ids 
       event.preventDefault(); avanzar(event.key === 'ArrowRight' ? 1 : -1);
     }}>
       {ids.map(id => productos.find(producto => producto.id === id)).filter(Boolean).map(producto => (
-        <TarjetaProducto key={producto.id} producto={producto} categoria={obtenerCategoriaPrincipal(producto, categorias)}
+        <TarjetaProducto key={producto.id} producto={producto}
+          categoria={categorias.find(item => item.id === producto.defaultCollectionId)
+            ?? obtenerCategoriaPrincipal(producto, categorias)}
           className="tarjeta-destacado" sizes="(min-width: 1024px) 25vw, (min-width: 600px) 50vw, 90vw" />
       ))}
     </div>

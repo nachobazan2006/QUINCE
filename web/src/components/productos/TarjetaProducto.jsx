@@ -9,9 +9,11 @@ export default function TarjetaProducto({ producto, categoria, coleccionId, nive
   const Titulo = nivelTitulo === 2 ? 'h2' : 'h3';
   const ubicacion = useLocation();
   const [imagenFallida, cambiarImagenFallida] = useState(false);
-  const fotos = obtenerFotosColeccion(producto, coleccionId);
+  const coleccionVisibleId = coleccionId ?? producto.defaultCollectionId;
+  const fotos = obtenerFotosColeccion(producto, coleccionVisibleId);
   const foto = fotos?.image ?? producto.image;
-  const coleccion = fotos ? `?coleccion=${encodeURIComponent(coleccionId)}` : '';
+  const mantenerContexto = fotos || (producto.defaultCollectionId && producto.categoryIds.includes(coleccionVisibleId));
+  const coleccion = mantenerContexto ? `?coleccion=${encodeURIComponent(coleccionVisibleId)}` : '';
   const contenido = <>
     {foto && !imagenFallida ? <ImagenAdaptable imagen={foto} prioritaria={prioritaria} sizes={sizes}
       onError={() => cambiarImagenFallida(true)} />
