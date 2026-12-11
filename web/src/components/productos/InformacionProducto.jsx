@@ -1,12 +1,12 @@
 import { resourceUrl } from '../../services/data.js';
 import SelectorVarianteProducto from './SelectorVarianteProducto.jsx';
 
-export default function InformacionProducto({ producto, categorias, variantes, varianteActiva, alSeleccionarVariante }) {
+export default function InformacionProducto({ producto, categorias, categoriaContextual, variantes, varianteActiva, alSeleccionarVariante }) {
   const guia = typeof producto.sizeGuide === 'string' ? producto.sizeGuide.trim() : '';
   const guiaValida = guia && !guia.includes('#') && (/^https?:\/\//i.test(guia) || /^(?![a-z]+:|\/\/)[^\s]+$/i.test(guia));
   const caracteristicas = producto.characteristics || [];
   const tieneDescripcion = Boolean(producto.description || caracteristicas.length);
-  const nombresCategorias = producto.categoryIds
+  const nombresCategorias = categoriaContextual ? [categoriaContextual.name] : producto.categoryIds
     .map(id => categorias.find(categoria => categoria.id === id)?.name)
     .filter(Boolean);
   return <div className="informacion-producto">

@@ -919,7 +919,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA C/CORTE URBAN en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA C/CORTE URBAN en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA C/CORTE URBAN en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-detalle-960.webp",
+              "alt": "Vista de detalle de BERMUDA C/CORTE URBAN en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA C/CORTE URBAN en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA C/CORTE URBAN en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA C/CORTE URBAN en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-detalle-960.webp",
+              "alt": "Vista de detalle de BERMUDA C/CORTE URBAN en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-urban-negro-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "camiseta-de-hockey-dama-olimpic",
@@ -1489,7 +1627,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-chupin-urban-azul-frente-960.webp",
+            "alt": "Vista frontal de CHUPIN URBAN en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chupin-urban-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chupin-urban-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chupin-urban-azul-frente-960.webp",
+              "alt": "Vista frontal de CHUPIN URBAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chupin-urban-azul-costado-960.webp",
+              "alt": "Vista de costado de CHUPIN URBAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chupin-urban-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHUPIN URBAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-chupin-urban-azul-frente-960.webp",
+            "alt": "Vista frontal de CHUPIN URBAN en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chupin-urban-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chupin-urban-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chupin-urban-azul-frente-960.webp",
+              "alt": "Vista frontal de CHUPIN URBAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chupin-urban-azul-costado-960.webp",
+              "alt": "Vista de costado de CHUPIN URBAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chupin-urban-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHUPIN URBAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-urban-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "chupin-urban-mujer",
@@ -1946,7 +2222,213 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA C/CORTE NEW LINE en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-960.webp",
+              "alt": "Vista de perfil de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA C/CORTE NEW LINE en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-960.webp",
+              "alt": "Vista de perfil de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "urban": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA C/CORTE NEW LINE en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-960.webp",
+              "alt": "Vista de perfil de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-perfil-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA C/CORTE NEW LINE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-c-corte-new-line-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "bermuda-heat-rustica",
@@ -2041,7 +2523,281 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color gris oscuro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color gris oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-960.webp",
+              "alt": "Vista de perfil de BERMUDA HEAT RUSTICA en color gris oscuro",
+              "width": 896,
+              "height": 1200,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-960.webp",
+                  "width": 896
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA HEAT RUSTICA en color gris oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "institutions": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color gris oscuro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color gris oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-960.webp",
+              "alt": "Vista de perfil de BERMUDA HEAT RUSTICA en color gris oscuro",
+              "width": 896,
+              "height": 1200,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-960.webp",
+                  "width": 896
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA HEAT RUSTICA en color gris oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "hockey-masculino": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-negro-perfil-960.webp",
+              "alt": "Vista de perfil de BERMUDA HEAT RUSTICA en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-perfil-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-negro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA HEAT RUSTICA en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "basquet": {
+          "image": {
+            "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-960.webp",
+            "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-960.webp",
+              "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-negro-perfil-960.webp",
+              "alt": "Vista de perfil de BERMUDA HEAT RUSTICA en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-perfil-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-bermuda-heat-rustica-negro-dorso-960.webp",
+              "alt": "Vista trasera de BERMUDA HEAT RUSTICA en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-bermuda-heat-rustica-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "buzo-canguro-basic",
@@ -2583,7 +3339,277 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "hockey-masculino": {
+          "image": {
+            "src": "images/productos/nuevo-campera-softshell-rojo-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA SOFTSHELL en color rojo",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-softshell-rojo-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-softshell-rojo-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-softshell-rojo-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA SOFTSHELL en color rojo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-softshell-rojo-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-softshell-rojo-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-softshell-rojo-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA SOFTSHELL en color rojo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-softshell-rojo-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-softshell-rojo-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-softshell-rojo-alternativa-960.webp",
+              "alt": "Vista alternativa de CAMPERA SOFTSHELL en color rojo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-softshell-rojo-alternativa-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-softshell-rojo-alternativa-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "rugby": {
+          "image": {
+            "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
+            "alt": "CAMPERA SOFTSHELL, fotografía 1",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 1",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/catalogo-1c0d0b2cb35d3a7e10ad5213-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 2",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-1c0d0b2cb35d3a7e10ad5213-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-1c0d0b2cb35d3a7e10ad5213-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/catalogo-c283a5ea18af2878f5ef59d4-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 3",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-c283a5ea18af2878f5ef59d4-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-c283a5ea18af2878f5ef59d4-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/catalogo-bce593162019b54656e72c38-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 4",
+              "width": 960,
+              "height": 960,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-bce593162019b54656e72c38-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-bce593162019b54656e72c38-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/catalogo-c3da124f9f23ff3819c322b5-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 5",
+              "width": 960,
+              "height": 960,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-c3da124f9f23ff3819c322b5-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-c3da124f9f23ff3819c322b5-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "institutions": {
+          "image": {
+            "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
+            "alt": "CAMPERA SOFTSHELL, fotografía 1",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 1",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-c8e0f60baaa54b159cfb79de-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/catalogo-1c0d0b2cb35d3a7e10ad5213-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 2",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-1c0d0b2cb35d3a7e10ad5213-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-1c0d0b2cb35d3a7e10ad5213-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/catalogo-c283a5ea18af2878f5ef59d4-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 3",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-c283a5ea18af2878f5ef59d4-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-c283a5ea18af2878f5ef59d4-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/catalogo-bce593162019b54656e72c38-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 4",
+              "width": 960,
+              "height": 960,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-bce593162019b54656e72c38-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-bce593162019b54656e72c38-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/catalogo-c3da124f9f23ff3819c322b5-960.webp",
+              "alt": "CAMPERA SOFTSHELL, fotografía 5",
+              "width": 960,
+              "height": 960,
+              "variants": [
+                {
+                  "src": "images/productos/catalogo-c3da124f9f23ff3819c322b5-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/catalogo-c3da124f9f23ff3819c322b5-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "chupin-fitness",
@@ -2765,7 +3791,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-960.webp",
+            "alt": "Vista de costado de CHUPIN NEW LINE HOMBRE en color gris",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-960.webp",
+              "alt": "Vista de costado de CHUPIN NEW LINE HOMBRE en color gris",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chupin-new-line-hombre-gris-frente-960.webp",
+              "alt": "Vista frontal de CHUPIN NEW LINE HOMBRE en color gris",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chupin-new-line-hombre-gris-dorso-960.webp",
+              "alt": "Vista trasera de CHUPIN NEW LINE HOMBRE en color gris",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-960.webp",
+            "alt": "Vista de costado de CHUPIN NEW LINE HOMBRE en color gris",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-960.webp",
+              "alt": "Vista de costado de CHUPIN NEW LINE HOMBRE en color gris",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chupin-new-line-hombre-gris-frente-960.webp",
+              "alt": "Vista frontal de CHUPIN NEW LINE HOMBRE en color gris",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chupin-new-line-hombre-gris-dorso-960.webp",
+              "alt": "Vista trasera de CHUPIN NEW LINE HOMBRE en color gris",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chupin-new-line-hombre-gris-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "jogging-basic",
@@ -2966,7 +4130,213 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+            "alt": "Vista frontal de MUSCULOSA JERSEY HOMBRE en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+              "alt": "Vista frontal de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-960.webp",
+              "alt": "Vista trasera de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-960.webp",
+              "alt": "Vista de detalle de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "urban": {
+          "image": {
+            "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+            "alt": "Vista frontal de MUSCULOSA JERSEY HOMBRE en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+              "alt": "Vista frontal de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-960.webp",
+              "alt": "Vista trasera de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-960.webp",
+              "alt": "Vista de detalle de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "basquet": {
+          "image": {
+            "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+            "alt": "Vista frontal de MUSCULOSA JERSEY HOMBRE en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+              "alt": "Vista frontal de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-960.webp",
+              "alt": "Vista trasera de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-960.webp",
+              "alt": "Vista de detalle de MUSCULOSA JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-musculosa-jersey-hombre-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "musculosa-sublimada-hombre",
@@ -3335,7 +4705,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-960.webp",
+            "alt": "Vista frontal de REMERA BASIC DRY FIT en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-960.webp",
+              "alt": "Vista frontal de REMERA BASIC DRY FIT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-basic-dry-fit-azul-dorso-960.webp",
+              "alt": "Vista trasera de REMERA BASIC DRY FIT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-basic-dry-fit-azul-sin-modelo-960.webp",
+              "alt": "Vista sin modelo de REMERA BASIC DRY FIT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-sin-modelo-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-sin-modelo-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-960.webp",
+            "alt": "Vista frontal de REMERA BASIC DRY FIT en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-960.webp",
+              "alt": "Vista frontal de REMERA BASIC DRY FIT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-basic-dry-fit-azul-dorso-960.webp",
+              "alt": "Vista trasera de REMERA BASIC DRY FIT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-basic-dry-fit-azul-sin-modelo-960.webp",
+              "alt": "Vista sin modelo de REMERA BASIC DRY FIT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-sin-modelo-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-basic-dry-fit-azul-sin-modelo-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "remera-c-corte-raglan-dry-fit",
@@ -3349,66 +4857,66 @@
         "basquet"
       ],
       "image": {
-        "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
-        "alt": "REMERA C/CORTE RAGLAN DRY-FIT, vista frontal",
+        "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-frente-960.webp",
+        "alt": "Vista frontal de REMERA C/CORTE RAGLAN DRY-FIT en color negro",
         "width": 960,
         "height": 1286,
         "variants": [
           {
-            "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-480.webp",
+            "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-frente-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
+            "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-frente-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
-          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, vista frontal",
+          "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-frente-960.webp",
+          "alt": "Vista frontal de REMERA C/CORTE RAGLAN DRY-FIT en color negro",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-480.webp",
+              "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-frente-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-1-960.webp",
+              "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-frente-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-2-960.webp",
-          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, vista frontal alternativa",
+          "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-dorso-960.webp",
+          "alt": "Vista trasera de REMERA C/CORTE RAGLAN DRY-FIT en color negro",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-2-480.webp",
+              "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-dorso-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-2-960.webp",
+              "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-dorso-960.webp",
               "width": 960
             }
           ]
         },
         {
-          "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-3-960.webp",
-          "alt": "REMERA C/CORTE RAGLAN DRY-FIT, detalle del tejido",
+          "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-detalle-960.webp",
+          "alt": "Vista de detalle de REMERA C/CORTE RAGLAN DRY-FIT en color negro",
           "width": 960,
           "height": 1286,
           "variants": [
             {
-              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-3-480.webp",
+              "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-detalle-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/sin-escudos-remera-c-corte-raglan-dry-fit-3-960.webp",
+              "src": "images/productos/nuevo-remera-c-corte-raglan-dry-fit-negro-detalle-960.webp",
               "width": 960
             }
           ]
@@ -3476,7 +4984,213 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+            "alt": "Vista frontal de REMERA C/CORTE JERSEY HOMBRE en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+              "alt": "Vista frontal de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-960.webp",
+              "alt": "Vista trasera de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-960.webp",
+              "alt": "Vista de detalle de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+            "alt": "Vista frontal de REMERA C/CORTE JERSEY HOMBRE en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+              "alt": "Vista frontal de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-960.webp",
+              "alt": "Vista trasera de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-960.webp",
+              "alt": "Vista de detalle de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "basquet": {
+          "image": {
+            "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+            "alt": "Vista frontal de REMERA C/CORTE JERSEY HOMBRE en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+              "alt": "Vista frontal de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-960.webp",
+              "alt": "Vista trasera de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-960.webp",
+              "alt": "Vista de detalle de REMERA C/CORTE JERSEY HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-remera-c-corte-jersey-hombre-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "remera-oslo",
@@ -3774,7 +5488,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-960.webp",
+            "alt": "Vista frontal de ROMPEVIENTO GLASGOW C/CAPUCHA en color azul oscuro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-960.webp",
+              "alt": "Vista frontal de ROMPEVIENTO GLASGOW C/CAPUCHA en color azul oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-capucha-960.webp",
+              "alt": "Vista con capucha de ROMPEVIENTO GLASGOW C/CAPUCHA en color azul oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-capucha-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-capucha-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-dorso-960.webp",
+              "alt": "Vista trasera de ROMPEVIENTO GLASGOW C/CAPUCHA en color azul oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-960.webp",
+            "alt": "Vista frontal de ROMPEVIENTO GLASGOW C/CAPUCHA en color azul oscuro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-960.webp",
+              "alt": "Vista frontal de ROMPEVIENTO GLASGOW C/CAPUCHA en color azul oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-capucha-960.webp",
+              "alt": "Vista con capucha de ROMPEVIENTO GLASGOW C/CAPUCHA en color azul oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-capucha-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-capucha-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-dorso-960.webp",
+              "alt": "Vista trasera de ROMPEVIENTO GLASGOW C/CAPUCHA en color azul oscuro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-glasgow-c-capucha-azul-oscuro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "short-c-corte-wave",
@@ -4002,7 +5854,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-termica-hombre-azul-frente-960.webp",
+            "alt": "Vista frontal de TERMICA HOMBRE en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-termica-hombre-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-termica-hombre-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-termica-hombre-azul-frente-960.webp",
+              "alt": "Vista frontal de TERMICA HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-termica-hombre-azul-dorso-960.webp",
+              "alt": "Vista trasera de TERMICA HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-termica-hombre-azul-sin-modelo-960.webp",
+              "alt": "Vista sin modelo de TERMICA HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-sin-modelo-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-sin-modelo-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-termica-hombre-azul-frente-960.webp",
+            "alt": "Vista frontal de TERMICA HOMBRE en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-termica-hombre-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-termica-hombre-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-termica-hombre-azul-frente-960.webp",
+              "alt": "Vista frontal de TERMICA HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-termica-hombre-azul-dorso-960.webp",
+              "alt": "Vista trasera de TERMICA HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-termica-hombre-azul-sin-modelo-960.webp",
+              "alt": "Vista sin modelo de TERMICA HOMBRE en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-sin-modelo-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-termica-hombre-azul-sin-modelo-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "buzo-canguro-c-corte-new-line",
@@ -4139,7 +6129,213 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+            "alt": "Vista frontal de BUZO CANGURO OVERSIZE en color gris claro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+              "alt": "Vista frontal de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-960.webp",
+              "alt": "Vista trasera de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-960.webp",
+              "alt": "Vista de detalle de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+            "alt": "Vista frontal de BUZO CANGURO OVERSIZE en color gris claro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+              "alt": "Vista frontal de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-960.webp",
+              "alt": "Vista trasera de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-960.webp",
+              "alt": "Vista de detalle de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "basquet": {
+          "image": {
+            "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+            "alt": "Vista frontal de BUZO CANGURO OVERSIZE en color gris claro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+              "alt": "Vista frontal de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-960.webp",
+              "alt": "Vista trasera de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-960.webp",
+              "alt": "Vista de detalle de BUZO CANGURO OVERSIZE en color gris claro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-buzo-canguro-oversize-gris-claro-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "buzo-medio-cierre",
@@ -4370,7 +6566,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-960.webp",
+            "alt": "Vista frontal de CAMISA OXFORD MANGA LARGA en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-960.webp",
+              "alt": "Vista frontal de CAMISA OXFORD MANGA LARGA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-dorso-960.webp",
+              "alt": "Vista trasera de CAMISA OXFORD MANGA LARGA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-detalle-960.webp",
+              "alt": "Vista de detalle de CAMISA OXFORD MANGA LARGA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-960.webp",
+            "alt": "Vista frontal de CAMISA OXFORD MANGA LARGA en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-960.webp",
+              "alt": "Vista frontal de CAMISA OXFORD MANGA LARGA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-dorso-960.webp",
+              "alt": "Vista trasera de CAMISA OXFORD MANGA LARGA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-detalle-960.webp",
+              "alt": "Vista de detalle de CAMISA OXFORD MANGA LARGA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-camisa-oxford-manga-larga-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "camiseta-futbol-box",
@@ -4460,7 +6794,349 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-960.webp",
+              "alt": "Vista de detalle de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "institutions": {
+          "image": {
+            "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-960.webp",
+              "alt": "Vista de detalle de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "basquet": {
+          "image": {
+            "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-960.webp",
+              "alt": "Vista de detalle de CAMPERA CANGURO C/CORTE RAGLAN AIR en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-negro-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "hockey-masculino": {
+          "image": {
+            "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color bordo",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color bordo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA CANGURO C/CORTE RAGLAN AIR en color bordo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-detalle-960.webp",
+              "alt": "Vista de detalle de CAMPERA CANGURO C/CORTE RAGLAN AIR en color bordo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "urban": {
+          "image": {
+            "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color bordo",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RAGLAN AIR en color bordo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA CANGURO C/CORTE RAGLAN AIR en color bordo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-detalle-960.webp",
+              "alt": "Vista de detalle de CAMPERA CANGURO C/CORTE RAGLAN AIR en color bordo",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-raglan-air-bordo-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "campera-canguro-c-corte-RANGLAN-rugby",
@@ -4523,7 +7199,213 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "hockey-masculino": {
+          "image": {
+            "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-960.webp",
+              "alt": "Vista de perfil de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "institutions": {
+          "image": {
+            "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-960.webp",
+              "alt": "Vista de perfil de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "basquet": {
+          "image": {
+            "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+            "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+              "alt": "Vista frontal de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-960.webp",
+              "alt": "Vista de perfil de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-perfil-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-960.webp",
+              "alt": "Vista trasera de CAMPERA CANGURO C/CORTE RANGLAN en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-campera-canguro-c-corte-ranglan-rugby-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "campera-canguro-c-corte-RANGLAN-training",
@@ -4645,7 +7527,213 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA BASICA DRY-FIT en color blanco",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-960.webp",
+              "alt": "Vista sin modelo de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA BASICA DRY-FIT en color blanco",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-960.webp",
+              "alt": "Vista sin modelo de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "urban": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA BASICA DRY-FIT en color blanco",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-960.webp",
+              "alt": "Vista sin modelo de CHOMBA BASICA DRY-FIT en color blanco",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-dry-fit-blanco-sin-modelo-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "chomba-basica-jersey",
@@ -4708,7 +7796,213 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA BASICA JERSEY en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-960.webp",
+              "alt": "Vista alternativa de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA BASICA JERSEY en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-960.webp",
+              "alt": "Vista alternativa de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "basquet": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA BASICA JERSEY en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-960.webp",
+              "alt": "Vista alternativa de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-alternativa-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA BASICA JERSEY en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-basica-jersey-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "chomba-c-corte-cut",
@@ -4787,7 +8081,213 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA C/CORTE CUT en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-960.webp",
+              "alt": "Vista de detalle de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA C/CORTE CUT en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-960.webp",
+              "alt": "Vista de detalle de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "basquet": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA C/CORTE CUT en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-960.webp",
+              "alt": "Vista de detalle de CHOMBA C/CORTE CUT en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-c-corte-cut-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "chomba-c-corte-partex",
@@ -5099,7 +8599,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-jogguer-essential-negro-frente-960.webp",
+            "alt": "Vista frontal de JOGGER ESSENTIAL en color negro",
+            "width": 896,
+            "height": 1200,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-jogguer-essential-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-jogguer-essential-negro-frente-960.webp",
+                "width": 896
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-jogguer-essential-negro-frente-960.webp",
+              "alt": "Vista frontal de JOGGER ESSENTIAL en color negro",
+              "width": 896,
+              "height": 1200,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-negro-frente-960.webp",
+                  "width": 896
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-jogguer-essential-negro-costado-960.webp",
+              "alt": "Vista de costado de JOGGER ESSENTIAL en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-negro-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-negro-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-jogguer-essential-negro-dorso-960.webp",
+              "alt": "Vista trasera de JOGGER ESSENTIAL en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "hockey-masculino": {
+          "image": {
+            "src": "images/productos/nuevo-jogguer-essential-verde-frente-960.webp",
+            "alt": "Vista frontal de JOGGER ESSENTIAL en color verde",
+            "width": 896,
+            "height": 1200,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-jogguer-essential-verde-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-jogguer-essential-verde-frente-960.webp",
+                "width": 896
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-jogguer-essential-verde-frente-960.webp",
+              "alt": "Vista frontal de JOGGER ESSENTIAL en color verde",
+              "width": 896,
+              "height": 1200,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-verde-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-verde-frente-960.webp",
+                  "width": 896
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-jogguer-essential-verde-costado-960.webp",
+              "alt": "Vista de costado de JOGGER ESSENTIAL en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-verde-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-verde-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-jogguer-essential-verde-dorso-960.webp",
+              "alt": "Vista trasera de JOGGER ESSENTIAL en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-verde-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-jogguer-essential-verde-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "musculosa-sublimada-mujer",
@@ -5251,7 +8889,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-960.webp",
+            "alt": "Vista frontal de PANTALON CLASSIC GABARDINA en color verde",
+            "width": 896,
+            "height": 1200,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-960.webp",
+                "width": 896
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-960.webp",
+              "alt": "Vista frontal de PANTALON CLASSIC GABARDINA en color verde",
+              "width": 896,
+              "height": 1200,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-960.webp",
+                  "width": 896
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-dorso-960.webp",
+              "alt": "Vista trasera de PANTALON CLASSIC GABARDINA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-detalle-960.webp",
+              "alt": "Vista de detalle de PANTALON CLASSIC GABARDINA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "urban": {
+          "image": {
+            "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-960.webp",
+            "alt": "Vista frontal de PANTALON CLASSIC GABARDINA en color verde",
+            "width": 896,
+            "height": 1200,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-960.webp",
+                "width": 896
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-960.webp",
+              "alt": "Vista frontal de PANTALON CLASSIC GABARDINA en color verde",
+              "width": 896,
+              "height": 1200,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-frente-960.webp",
+                  "width": 896
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-dorso-960.webp",
+              "alt": "Vista trasera de PANTALON CLASSIC GABARDINA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-detalle-960.webp",
+              "alt": "Vista de detalle de PANTALON CLASSIC GABARDINA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-pantalon-classic-gabardina-verde-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "remera-con-corte-running-hombre",
@@ -5407,7 +9183,145 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-960.webp",
+            "alt": "Vista frontal de ROMPEVIENTO RUNNING C/CAPUCHA en color verde",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-960.webp",
+              "alt": "Vista frontal de ROMPEVIENTO RUNNING C/CAPUCHA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-alternativa-960.webp",
+              "alt": "Vista alternativa de ROMPEVIENTO RUNNING C/CAPUCHA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-alternativa-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-alternativa-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-dorso-960.webp",
+              "alt": "Vista trasera de ROMPEVIENTO RUNNING C/CAPUCHA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-960.webp",
+            "alt": "Vista frontal de ROMPEVIENTO RUNNING C/CAPUCHA en color verde",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-960.webp",
+              "alt": "Vista frontal de ROMPEVIENTO RUNNING C/CAPUCHA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-alternativa-960.webp",
+              "alt": "Vista alternativa de ROMPEVIENTO RUNNING C/CAPUCHA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-alternativa-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-alternativa-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-dorso-960.webp",
+              "alt": "Vista trasera de ROMPEVIENTO RUNNING C/CAPUCHA en color verde",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-rompeviento-running-c-capucha-verde-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "camperon",
@@ -5862,6 +9776,74 @@
               ]
             }
           ]
+        },
+        "hockey-masculino": {
+          "image": {
+            "src": "images/productos/nuevo-chomba-corte-puma-azul-frente-960.webp",
+            "alt": "Vista frontal de CHOMBA C/CORTE PUMA en color azul",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-chomba-corte-puma-azul-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-chomba-corte-puma-azul-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-chomba-corte-puma-azul-frente-960.webp",
+              "alt": "Vista frontal de CHOMBA C/CORTE PUMA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-corte-puma-azul-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-corte-puma-azul-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-corte-puma-azul-dorso-960.webp",
+              "alt": "Vista trasera de CHOMBA C/CORTE PUMA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-corte-puma-azul-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-corte-puma-azul-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-chomba-corte-puma-azul-detalle-960.webp",
+              "alt": "Vista de detalle de CHOMBA C/CORTE PUMA en color azul",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-chomba-corte-puma-azul-detalle-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-chomba-corte-puma-azul-detalle-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
         }
       }
     },
@@ -6293,7 +10275,281 @@
             }
           ]
         }
-      ]
+      ],
+      "collectionPhotos": {
+        "rugby": {
+          "image": {
+            "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+            "alt": "Vista frontal de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+              "alt": "Vista frontal de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-960.webp",
+              "alt": "Vista de costado de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-960.webp",
+              "alt": "Vista trasera de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "futbol": {
+          "image": {
+            "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+            "alt": "Vista frontal de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+              "alt": "Vista frontal de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-960.webp",
+              "alt": "Vista de costado de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-960.webp",
+              "alt": "Vista trasera de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "running": {
+          "image": {
+            "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+            "alt": "Vista frontal de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+              "alt": "Vista frontal de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-960.webp",
+              "alt": "Vista de costado de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-960.webp",
+              "alt": "Vista trasera de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        },
+        "training": {
+          "image": {
+            "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+            "alt": "Vista frontal de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+            "width": 960,
+            "height": 1286,
+            "variants": [
+              {
+                "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-480.webp",
+                "width": 480
+              },
+              {
+                "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+                "width": 960
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+              "alt": "Vista frontal de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-frente-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-960.webp",
+              "alt": "Vista de costado de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-costado-960.webp",
+                  "width": 960
+                }
+              ]
+            },
+            {
+              "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-960.webp",
+              "alt": "Vista trasera de SHORT FITNESS MICROFIBRA ELASTIZADA HOMBRE en color negro",
+              "width": 960,
+              "height": 1286,
+              "variants": [
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-480.webp",
+                  "width": 480
+                },
+                {
+                  "src": "images/productos/nuevo-short-fitness-microfibra-elastizada-hombre-negro-dorso-960.webp",
+                  "width": 960
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }

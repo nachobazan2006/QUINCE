@@ -9,7 +9,7 @@ import ProductosRelacionados from '../components/productos/ProductosRelacionados
 import { obtenerFotosColeccion, obtenerImagenesDetalle, obtenerProductosRelacionados } from '../services/catalogo.js';
 import '../styles/detalle-producto.css';
 
-function ContenidoDetalleProducto({ producto, categoria, relacionados, categorias }) {
+function ContenidoDetalleProducto({ producto, categoria, categoriaContextual, relacionados, categorias }) {
   const ubicacion = useLocation();
   const navegar = useNavigate();
   const variantes = Array.isArray(producto.colorVariants) ? producto.colorVariants : [];
@@ -29,7 +29,7 @@ function ContenidoDetalleProducto({ producto, categoria, relacionados, categoria
       <GaleriaProducto key={`${producto.id}-${varianteActiva?.id ?? 'original'}`}
         imagenes={obtenerImagenesDetalle(productoConGaleriaActiva)} nombre={producto.name}
         normalizarEncuadre={variantes.length > 1} />
-      <InformacionProducto producto={producto} categorias={categorias} variantes={variantes}
+      <InformacionProducto producto={producto} categorias={categorias} categoriaContextual={categoriaContextual} variantes={variantes}
         varianteActiva={varianteActiva} alSeleccionarVariante={cambiarVarianteActiva} />
     </article>
     <ProductosRelacionados productos={relacionados} categorias={categorias} />
@@ -57,6 +57,7 @@ export default function PaginaDetalleProducto() {
         (fotosColeccion ? coleccion : producto.categoryIds[0]));
       const relacionados = obtenerProductosRelacionados(producto, datos.products);
       return <ContenidoDetalleProducto key={`${producto.id}-${fotosColeccion ? coleccion : "original"}`} producto={productoVisible} categoria={categoria}
+        categoriaContextual={fotosColeccion ? categoria : null}
         relacionados={relacionados} categorias={colecciones.categories} />;
     }}</DataState>}</DataState>
   </div>;

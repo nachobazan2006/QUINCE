@@ -212,7 +212,23 @@
       },
       "designStatus": "pending",
       "pendingMessage": "Listado de esta disciplina pendiente de implementación.",
-      "view": "collection"
+      "view": "collection",
+      "sportsBannerImage": {
+        "src": "images/categorias/hockey-masculino-banner-nuevo-992.webp",
+        "alt": "Jugador de hockey masculino con conjunto azul oscuro y palo",
+        "width": 992,
+        "height": 1600,
+        "variants": [
+          {
+            "src": "images/categorias/hockey-masculino-banner-nuevo-480.webp",
+            "width": 480
+          },
+          {
+            "src": "images/categorias/hockey-masculino-banner-nuevo-992.webp",
+            "width": 992
+          }
+        ]
+      }
     },
     {
       "id": "futbol",
