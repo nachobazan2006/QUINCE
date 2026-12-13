@@ -881,67 +881,79 @@
         "hockey-masculino"
       ],
       "image": {
-        "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-960.webp",
-        "alt": "CAMISETA HOCKEY MASCULINO, fotografía 1",
+        "src": "images/productos/camiseta-hockey-masculino-frente-960.webp",
+        "alt": "Modelo de frente con camiseta de hockey masculino azul marino",
         "width": 960,
-        "height": 1286,
+        "height": 1280,
         "variants": [
           {
-            "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-480.webp",
+            "src": "images/productos/camiseta-hockey-masculino-frente-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-960.webp",
+            "src": "images/productos/camiseta-hockey-masculino-frente-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-960.webp",
-          "alt": "CAMISETA HOCKEY MASCULINO, fotografía 1",
+          "src": "images/productos/camiseta-hockey-masculino-frente-960.webp",
+          "alt": "Modelo de frente con camiseta de hockey masculino azul marino",
           "width": 960,
-          "height": 1286,
+          "height": 1280,
           "variants": [
             {
-              "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-480.webp",
+              "src": "images/productos/camiseta-hockey-masculino-frente-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-960.webp",
+              "src": "images/productos/camiseta-hockey-masculino-frente-960.webp",
               "width": 960
+            },
+            {
+              "src": "images/productos/camiseta-hockey-masculino-frente-1200.webp",
+              "width": 1200
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-bbc8a7a050e23ff0d2feca16-960.webp",
-          "alt": "CAMISETA HOCKEY MASCULINO, fotografía 2",
+          "src": "images/productos/camiseta-hockey-masculino-espalda-960.webp",
+          "alt": "Espalda de camiseta de hockey masculino azul marino con número 28",
           "width": 960,
-          "height": 1286,
+          "height": 1280,
           "variants": [
             {
-              "src": "images/productos/catalogo-bbc8a7a050e23ff0d2feca16-480.webp",
+              "src": "images/productos/camiseta-hockey-masculino-espalda-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-bbc8a7a050e23ff0d2feca16-960.webp",
+              "src": "images/productos/camiseta-hockey-masculino-espalda-960.webp",
               "width": 960
+            },
+            {
+              "src": "images/productos/camiseta-hockey-masculino-espalda-1200.webp",
+              "width": 1200
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-4ab75460ed1db0a88ff07ac3-960.webp",
-          "alt": "CAMISETA HOCKEY MASCULINO, fotografía 3",
+          "src": "images/productos/camiseta-hockey-masculino-sin-modelo-960.webp",
+          "alt": "Camiseta de hockey masculino azul marino sin modelo",
           "width": 960,
-          "height": 1286,
+          "height": 1280,
           "variants": [
             {
-              "src": "images/productos/catalogo-4ab75460ed1db0a88ff07ac3-480.webp",
+              "src": "images/productos/camiseta-hockey-masculino-sin-modelo-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-4ab75460ed1db0a88ff07ac3-960.webp",
+              "src": "images/productos/camiseta-hockey-masculino-sin-modelo-960.webp",
               "width": 960
+            },
+            {
+              "src": "images/productos/camiseta-hockey-masculino-sin-modelo-1200.webp",
+              "width": 1200
             }
           ]
         }
