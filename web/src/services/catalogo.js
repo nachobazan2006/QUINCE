@@ -1,3 +1,10 @@
+function prioridadDeJuego(producto) {
+  if (/^(CAMISETA|REMERA|MUSCULOSA)\b/i.test(producto.name)) return 0;
+  if (/^(SHORT|POLLERA)\b/i.test(producto.name)) return 1;
+  if (/^MEDIAS\b/i.test(producto.name)) return 2;
+  return 3;
+}
+
 export function obtenerProductosColeccion(productos, categorias, categoriaId) {
   const incluidos = new Set([categoriaId]);
   // incluimos los hijos sin cambiar el orden editorial del archivo de productos
@@ -8,7 +15,10 @@ export function obtenerProductosColeccion(productos, categorias, categoriaId) {
       if (incluidos.has(categoria.parentId)) incluidos.add(categoria.id);
     });
   } while (cantidadAnterior !== incluidos.size);
-  return productos.filter(producto => producto.categoryIds.some(id => incluidos.has(id)));
+  const seleccion = productos.filter(producto => producto.categoryIds.some(id => incluidos.has(id)));
+  // rugby ya tiene el orden de juego definido por el catálogo original
+  if (categoriaId === 'rugby') return seleccion;
+  return seleccion.sort((a, b) => prioridadDeJuego(a) - prioridadDeJuego(b));
 }
 
 export function obtenerCategoriaPrincipal(producto, categorias) {

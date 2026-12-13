@@ -104,7 +104,7 @@ async function comprobar() {
         ['/deportes/hockey-masculino', catalogo.products.filter(p => p.categoryIds.includes('hockey-masculino')).length, 'Hockey masculino'],
         ['/urbano', catalogo.products.filter(p => p.categoryIds.includes('urban')).length, 'Urbano'],
         ['/training', catalogo.products.filter(p => p.categoryIds.includes('training')).length, 'Training'],
-        ['/instituciones', catalogo.products.filter(p => p.categoryIds.includes('institutions')).length, 'Instituciones'],
+        ['/instituciones', catalogo.products.filter(p => p.categoryIds.includes('institutions')).length, 'Empresas y Colegio'],
       ]) {
         await visitar(origen + ruta, `document.querySelectorAll('.grilla-productos article').length === ${cantidad}`);
         assert.equal(await evaluar('document.querySelector("main h1").textContent'), nombre);

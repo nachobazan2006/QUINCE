@@ -1486,67 +1486,79 @@
         "hockey-masculino"
       ],
       "image": {
-        "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-960.webp",
-        "alt": "CAMISETA HOCKEY MASCULINO, fotografía 1",
+        "src": "images/productos/hockey-masculino-frente-960.webp",
+        "alt": "Camiseta de hockey masculino, modelo de frente",
         "width": 960,
-        "height": 1286,
+        "height": 1280,
         "variants": [
           {
-            "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-480.webp",
+            "src": "images/productos/hockey-masculino-frente-480.webp",
             "width": 480
           },
           {
-            "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-960.webp",
+            "src": "images/productos/hockey-masculino-frente-960.webp",
             "width": 960
           }
         ]
       },
       "gallery": [
         {
-          "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-960.webp",
-          "alt": "CAMISETA HOCKEY MASCULINO, fotografía 1",
+          "src": "images/productos/hockey-masculino-frente-960.webp",
+          "alt": "Camiseta de hockey masculino, modelo de frente",
           "width": 960,
-          "height": 1286,
+          "height": 1280,
           "variants": [
             {
-              "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-480.webp",
+              "src": "images/productos/hockey-masculino-frente-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-a146b0a2d302b2f91c486b75-960.webp",
+              "src": "images/productos/hockey-masculino-frente-960.webp",
               "width": 960
+            },
+            {
+              "src": "images/productos/hockey-masculino-frente-1200.webp",
+              "width": 1200
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-bbc8a7a050e23ff0d2feca16-960.webp",
-          "alt": "CAMISETA HOCKEY MASCULINO, fotografía 2",
+          "src": "images/productos/hockey-masculino-espalda-960.webp",
+          "alt": "Camiseta de hockey masculino, modelo de espalda con dorsal 28",
           "width": 960,
-          "height": 1286,
+          "height": 1280,
           "variants": [
             {
-              "src": "images/productos/catalogo-bbc8a7a050e23ff0d2feca16-480.webp",
+              "src": "images/productos/hockey-masculino-espalda-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-bbc8a7a050e23ff0d2feca16-960.webp",
+              "src": "images/productos/hockey-masculino-espalda-960.webp",
               "width": 960
+            },
+            {
+              "src": "images/productos/hockey-masculino-espalda-1200.webp",
+              "width": 1200
             }
           ]
         },
         {
-          "src": "images/productos/catalogo-4ab75460ed1db0a88ff07ac3-960.webp",
-          "alt": "CAMISETA HOCKEY MASCULINO, fotografía 3",
+          "src": "images/productos/hockey-masculino-producto-960.webp",
+          "alt": "Camiseta de hockey masculino, prenda sin modelo",
           "width": 960,
-          "height": 1286,
+          "height": 1280,
           "variants": [
             {
-              "src": "images/productos/catalogo-4ab75460ed1db0a88ff07ac3-480.webp",
+              "src": "images/productos/hockey-masculino-producto-480.webp",
               "width": 480
             },
             {
-              "src": "images/productos/catalogo-4ab75460ed1db0a88ff07ac3-960.webp",
+              "src": "images/productos/hockey-masculino-producto-960.webp",
               "width": 960
+            },
+            {
+              "src": "images/productos/hockey-masculino-producto-1200.webp",
+              "width": 1200
             }
           ]
         }
@@ -2442,7 +2454,6 @@
         "rugby",
         "hockey-masculino",
         "futbol",
-        "institutions",
         "basquet"
       ],
       "image": {
@@ -2529,74 +2540,6 @@
       ],
       "collectionPhotos": {
         "rugby": {
-          "image": {
-            "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
-            "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color gris oscuro",
-            "width": 960,
-            "height": 1286,
-            "variants": [
-              {
-                "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-480.webp",
-                "width": 480
-              },
-              {
-                "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
-                "width": 960
-              }
-            ]
-          },
-          "gallery": [
-            {
-              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
-              "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color gris oscuro",
-              "width": 960,
-              "height": 1286,
-              "variants": [
-                {
-                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-480.webp",
-                  "width": 480
-                },
-                {
-                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
-                  "width": 960
-                }
-              ]
-            },
-            {
-              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-960.webp",
-              "alt": "Vista de perfil de BERMUDA HEAT RUSTICA en color gris oscuro",
-              "width": 896,
-              "height": 1200,
-              "variants": [
-                {
-                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-480.webp",
-                  "width": 480
-                },
-                {
-                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-perfil-960.webp",
-                  "width": 896
-                }
-              ]
-            },
-            {
-              "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-960.webp",
-              "alt": "Vista trasera de BERMUDA HEAT RUSTICA en color gris oscuro",
-              "width": 960,
-              "height": 1286,
-              "variants": [
-                {
-                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-480.webp",
-                  "width": 480
-                },
-                {
-                  "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-dorso-960.webp",
-                  "width": 960
-                }
-              ]
-            }
-          ]
-        },
-        "institutions": {
           "image": {
             "src": "images/productos/nuevo-bermuda-heat-rustica-gris-oscuro-frente-960.webp",
             "alt": "Vista frontal de BERMUDA HEAT RUSTICA en color gris oscuro",
@@ -4355,7 +4298,8 @@
         "hockey-masculino",
         "urban",
         "futbol",
-        "basquet"
+        "basquet",
+        "running"
       ],
       "image": {
         "src": "images/productos/catalogo-1212b0be16a80bbae0d2792a-960.webp",
@@ -8396,7 +8340,6 @@
         "rugby",
         "hockey-masculino",
         "futbol",
-        "urban",
         "basquet"
       ],
       "image": {
@@ -8551,7 +8494,8 @@
         "training",
         "rugby",
         "hockey-masculino",
-        "urban"
+        "urban",
+        "institutions"
       ],
       "image": {
         "src": "images/productos/catalogo-0107894e38a9c16674906b27-960.webp",
@@ -9880,7 +9824,6 @@
         "hockey-masculino",
         "futbol",
         "basquet",
-        "running",
         "training"
       ],
       "image": {
