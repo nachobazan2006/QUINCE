@@ -20,7 +20,7 @@
 
 .cabecera-categoria h1 {
   margin: 0;
-  font: 400 22px/1.2 Impact, 'Arial Narrow', Arial, sans-serif;
+  font: 400 22px/1.2 var(--fuente-titulos);
   text-transform: uppercase;
 }
 

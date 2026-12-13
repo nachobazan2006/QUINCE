@@ -16,7 +16,7 @@
   cursor: pointer;
   text-decoration: none;
   text-transform: uppercase;
-  font: 400 22px/1.2 Impact, 'Arial Narrow', Arial, sans-serif;
+  font: 400 22px/1.2 var(--fuente-titulos);
 }
 
 .volver-detalle > span {
@@ -199,6 +199,7 @@
 
 
 .informacion-producto h1 {
+  font-family: var(--fuente-titulos);
   margin: 0;
   font-size: clamp(24px, 2.3vw, 36px);
   font-weight: 500;
@@ -321,6 +322,7 @@
 }
 
 .productos-relacionados > h2 {
+  font-family: var(--fuente-titulos);
   margin: 0 0 40px;
   font-size: 30px;
   font-weight: 500;

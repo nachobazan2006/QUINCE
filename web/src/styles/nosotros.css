@@ -23,7 +23,7 @@
 
 .seccion-institucional h2 {
   margin: 0 0 10px;
-  font: 400 24px/1.2 Impact, 'Arial Narrow', Arial, sans-serif;
+  font: 400 24px/1.2 var(--fuente-titulos);
   text-transform: uppercase;
 }
 

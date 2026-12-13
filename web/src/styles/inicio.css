@@ -198,6 +198,7 @@
 }
 
 .texto-portada h2 {
+  font-family: var(--fuente-titulos);
   font-size: clamp(18px, 1.6vw, 24px);
   font-weight: 400;
   line-height: 1.15;
@@ -306,7 +307,7 @@
 
 .presentacion-marca h2 {
   margin: 0 0 12px;
-  font: 400 22px/1.2 Impact, 'Arial Narrow', Arial, sans-serif;
+  font: 400 22px/1.2 var(--fuente-titulos);
   text-transform: uppercase;
 }
 
@@ -324,7 +325,7 @@
 }
 
 .destacados-inicio > h2 {
-  font: 400 22px/1.2 Impact, 'Arial Narrow', Arial, sans-serif;
+  font: 400 22px/1.2 var(--fuente-titulos);
   text-transform: uppercase;
   margin: 0 0 20px;
 }

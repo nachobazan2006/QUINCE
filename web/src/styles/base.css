@@ -1,6 +1,29 @@
+/* plus jakarta sans variable (latin, OFL): cubre del 200 al 800 con un solo archivo */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('../assets/fonts/plus-jakarta-sans-latin-variable.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* futura condensed extrabold es paga: hasta tener el woff2 con licencia web solo se usa
+   si está instalada en el equipo; si no, queda el impact de siempre */
+@font-face {
+  font-family: 'Futura Quince Titulos';
+  src: local('Futura Condensed ExtraBold'), local('Futura-CondensedExtraBold');
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+:root {
+  --fuente-texto: 'Plus Jakarta Sans', Arial, sans-serif;
+  --fuente-titulos: 'Futura Quince Titulos', Impact, 'Arial Narrow', Arial, sans-serif;
+}
+
 * { box-sizing: border-box; }
-/* Arial es un fallback provisional: no se entregó la fuente del diseñador. */
-body { margin: 0; font-family: Arial, sans-serif; line-height: 1.5; color: #111; background: #fff; }
+body { margin: 0; font-family: var(--fuente-texto); line-height: 1.5; color: #111; background: #fff; }
 button { font: inherit; }
 .app-layout { min-height: 100svh; display: flex; flex-direction: column; }
 .contenido-provisional { flex: 1; padding-block: 32px 64px; overflow-wrap: anywhere; }
